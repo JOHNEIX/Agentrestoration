@@ -1,0 +1,254 @@
+{
+  "groups": {
+    "A": {
+      "trials": 45,
+      "metric_trials": 45,
+      "metric_scenes": 15,
+      "perfect_trials": 0,
+      "mean": {
+        "psnr": 13.112009824311752,
+        "ssim": 0.514991196717715,
+        "delta_psnr": 5.338681687733674,
+        "delta_ssim": 0.3235865755887785
+      },
+      "psnr_ci": [
+        11.503649306367379,
+        14.895879064521603
+      ],
+      "ssim_ci": [
+        0.44242399641693664,
+        0.5897695375785628
+      ],
+      "degraded_trials": 0,
+      "accepted": null,
+      "original_returns": 0,
+      "equivalent_images": 45,
+      "equivalent_vlm": 45,
+      "tools": 0,
+      "mean_equivalent_seconds": 31.068066666667196
+    },
+    "B": {
+      "trials": 45,
+      "metric_trials": 45,
+      "metric_scenes": 15,
+      "perfect_trials": 0,
+      "mean": {
+        "psnr": 11.398374371908954,
+        "ssim": 0.4025434460488326,
+        "delta_psnr": 3.625046235330879,
+        "delta_ssim": 0.21113882491989616
+      },
+      "psnr_ci": [
+        9.252414391330225,
+        13.641218103240568
+      ],
+      "ssim_ci": [
+        0.28741556755495445,
+        0.5144247831729073
+      ],
+      "degraded_trials": 0,
+      "accepted": 29,
+      "original_returns": 16,
+      "equivalent_images": 62,
+      "equivalent_vlm": 107,
+      "tools": 0,
+      "mean_equivalent_seconds": 52.16826666666602
+    },
+    "C": {
+      "trials": 45,
+      "metric_trials": 45,
+      "metric_scenes": 15,
+      "perfect_trials": 0,
+      "mean": {
+        "psnr": 14.185323283116693,
+        "ssim": 0.5152948968072505,
+        "delta_psnr": 6.411995146538616,
+        "delta_ssim": 0.3238902756783142
+      },
+      "psnr_ci": [
+        11.560551120686972,
+        17.21228848217636
+      ],
+      "ssim_ci": [
+        0.3916767651739763,
+        0.638564322461628
+      ],
+      "degraded_trials": 0,
+      "accepted": 36,
+      "original_returns": 9,
+      "equivalent_images": 62,
+      "equivalent_vlm": 123,
+      "tools": 16,
+      "mean_equivalent_seconds": 58.959111111110865
+    }
+  },
+  "paired": {
+    "B-A": {
+      "scenes": 15,
+      "trials": 45,
+      "mean_delta_psnr": -1.7136354524027955,
+      "mean_delta_ssim": -0.11244775066888239,
+      "psnr_ci": [
+        -2.8426558256055947,
+        -0.7296927136135658
+      ],
+      "ssim_ci": [
+        -0.18836108101456983,
+        -0.04590238325401969
+      ],
+      "wins": 0,
+      "ties": 8,
+      "losses": 7,
+      "per_scene": {
+        "lol_v1_1": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_111": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_146": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_179": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_22": {
+          "psnr": -3.5160265849900783,
+          "ssim": -0.2270905043366375
+        },
+        "lol_v1_23": {
+          "psnr": -4.733799616423134,
+          "ssim": -0.3774114380153725
+        },
+        "lol_v1_493": {
+          "psnr": -4.892651724046653,
+          "ssim": -0.264261647908721
+        },
+        "lol_v1_547": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_55": {
+          "psnr": -6.212065879144993,
+          "ssim": -0.3884468525580809
+        },
+        "lol_v1_665": {
+          "psnr": -3.499030906895227,
+          "ssim": -0.2765409749738064
+        },
+        "lol_v1_669": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_748": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_778": {
+          "psnr": -2.4551673104348066,
+          "ssim": -0.15776417639673543
+        },
+        "lol_v1_780": {
+          "psnr": -0.3957897641070384,
+          "ssim": 0.004799334156117996
+        },
+        "lol_v1_79": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        }
+      }
+    },
+    "C-B": {
+      "scenes": 15,
+      "trials": 45,
+      "mean_delta_psnr": 2.786948911207736,
+      "mean_delta_ssim": 0.11275145075841798,
+      "psnr_ci": [
+        0.6660370184547592,
+        6.155481914100207
+      ],
+      "ssim_ci": [
+        0.030954444548730687,
+        0.24312600869794512
+      ],
+      "wins": 3,
+      "ties": 12,
+      "losses": 0,
+      "per_scene": {
+        "lol_v1_1": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_111": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_146": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_179": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_22": {
+          "psnr": 13.099361739202232,
+          "ssim": 0.4643166682309603
+        },
+        "lol_v1_23": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_493": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_547": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_55": {
+          "psnr": 9.990555276821388,
+          "ssim": 0.5134925163154932
+        },
+        "lol_v1_665": {
+          "psnr": 18.71431665209242,
+          "ssim": 0.7134625768298163
+        },
+        "lol_v1_669": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_748": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_778": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_780": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "lol_v1_79": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        }
+      }
+    }
+  },
+  "completed_trials": 45,
+  "failed_trials": 0,
+  "planned_trials": 45,
+  "actual_requests": {
+    "image": 62,
+    "vlm": 123
+  },
+  "actual_tools": 16,
+  "recovered_trials": 0
+}

@@ -89,6 +89,7 @@ def recoverable_trial(trial):
 
 
 def run_trial(scene, repeat, settings, trial, detector, tool_lock, api=None, tool=None, recover=False):
+    requirement = scene.get("requirement", REQUIREMENT)
     trial = Path(trial)
     trial.mkdir(parents=True,exist_ok=True)
     result_file = trial/"result.json"
@@ -108,13 +109,13 @@ def run_trial(scene, repeat, settings, trial, detector, tool_lock, api=None, too
     try:
         first = Job(trial/"A",settings)
         jobs.append(first)
-        first.data.update(requirement=REQUIREMENT, provenance=shared.provenance,
+        first.data.update(requirement=requirement, provenance=shared.provenance,
                           experiment=dict(group="A",scene=scene["scene"],repeat=repeat))
         first.step("prepare","图片准备","running")
         original = prepare(scene["input"],first,settings)
         first.step("prepare","图片准备","success")
         first.step("analysis","退化分析","running")
-        analysis = shared.analyze(original,REQUIREMENT,first)
+        analysis = shared.analyze(original,requirement,first)
         first.data["analysis"] = analysis.model_dump()
         write_json(first.path/"analysis.json",analysis.model_dump())
         first.step("analysis","退化分析","success")
@@ -133,9 +134,9 @@ def run_trial(scene, repeat, settings, trial, detector, tool_lock, api=None, too
             jobs.append(job)
             job.data["experiment"] = dict(group=group,scene=scene["scene"],repeat=repeat,
                                          first_candidate_sha256=first_hash)
-            selected_tool = NoTool() if group == "B" else SerialTool(
+            selected_tool = NoTool() if group == "B" or scene.get("disable_tools", False) else SerialTool(
                 tool or RestorationTools(settings),tool_lock)
-            run(scene["input"],REQUIREMENT,settings,shared,detector,selected_tool,job=job)
+            run(scene["input"],requirement,settings,shared,detector,selected_tool,job=job)
             first_output = job.path/job.data["candidates"][0]["path"]
             if digest(first_output) != first_hash:
                 raise RuntimeError("First candidate differs between routes")
@@ -170,19 +171,28 @@ def source_hashes():
     sources.append(ROOT/"experiments/run_experiment2.py")
     if (ROOT/"experiments/rerun_experiment2.py").exists():
         sources.append(ROOT/"experiments/rerun_experiment2.py")
+    if (ROOT/"experiments/run_multidataset.py").exists():
+        sources.append(ROOT/"experiments/run_multidataset.py")
     return {str(p.relative_to(ROOT)).replace("\\","/"):digest(p) for p in sources}
 
 
 def prepare_run(args):
     settings = Settings.load(ROOT/args.config)
-    settings.restoration_task = "gaussian_denoising"
+    dataset = getattr(args, "dataset", "cbsd68_25")
+    from .tasks import TASKS, make_task_manifest
+    spec = TASKS.get(dataset)
+    settings.restoration_task = spec["task"] if spec else "gaussian_denoising"
+    data_root = args.data_root or (spec["root"] if spec else Path(r"F:\cvlab\datasets\test-data\denoising_testsets"))
     directory = ROOT/"experiments/runs"/(
         "experiment2_"+datetime.now().strftime("%Y%m%d_%H%M%S_")+uuid.uuid4().hex[:6])
     directory.mkdir(parents=True)
-    scenes = make_manifest(args.data_root,args.scenes,args.seed,directory)
+    scenes = (make_task_manifest(data_root,args.scenes,args.seed,directory,dataset) if spec else
+              make_manifest(data_root,args.scenes,args.seed,directory))
     protocol = dict(experiment="2",created_at=datetime.now(timezone.utc).isoformat(),
                     scenes=args.scenes,repeats=args.repeats,seed=args.seed,workers=args.workers,
-                    dataset="CBSD68_25",settings=settings.model_dump(),requirement=REQUIREMENT,
+                    dataset=dataset if spec else "CBSD68_25",dataset_label=spec["label"] if spec else "CBSD68_25",
+                    expected_tool=spec["tool"] if spec else "Restormer",
+                    settings=settings.model_dump(),requirement=spec["requirement"] if spec else REQUIREMENT,
                     source_sha256=source_hashes(),evaluation=dict(data_range=255,channel_axis=2,
                     ssim_win_size=7,ssim_gaussian_weights=False,ssim_sample_covariance=True,
                     ratio_limit=settings.ratio_pass,mapping="LANCZOS_to_reference_after_ratio_gate"),
@@ -210,7 +220,8 @@ def collect(directory):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-root",type=Path,default=Path(r"F:\cvlab\datasets\test-data\denoising_testsets"))
+    parser.add_argument("--data-root",type=Path)
+    parser.add_argument("--dataset",choices=("cbsd68_25","sots","rain100l","lol_v1"),default="cbsd68_25")
     parser.add_argument("--config",default="configs/default.json")
     parser.add_argument("--scenes",type=int,default=20)
     parser.add_argument("--repeats",type=int,default=3)

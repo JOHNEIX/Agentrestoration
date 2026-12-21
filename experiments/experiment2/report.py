@@ -118,7 +118,7 @@ def figures(directory, rows, summary, manifest):
         if not all((scene,repeat,g) in lookup for g in "ABC"): continue
         sample = next(m for m in manifest if m["scene"] == scene)
         fig,axes = plt.subplots(1,5,figsize=(16,4),layout="constrained")
-        panels = [("Noisy input",sample["input"]),("Reference",sample["reference"])]
+        panels = [("Degraded input",sample["input"]),("Reference",sample["reference"])]
         for group in "ABC":
             row = lookup[scene,repeat,group]
             value = row["metrics"]["psnr"]
@@ -183,7 +183,7 @@ def build_report(directory):
         human_note = (f"人工评价已完成 {human['unique_annotated']}/{human['unique_outputs']} 张独立输出，"
                       "详见 [人工复核报告](supplement/human_review_report.md)。")
     lines = ["# 实验二：单次编辑、验证重试与工具回退","",
-             f"数据：CBSD68_25，{protocol['scenes']} 个场景，每场景 {protocol['repeats']} 次。",
+             f"数据：{protocol.get('dataset_label',protocol.get('dataset','CBSD68_25'))}，{protocol['scenes']} 个场景，每场景 {protocol['repeats']} 次。",
              f"已完成 {summary['completed_trials']}/{summary['planned_trials']} 个三组配对试次；执行失败 {summary['failed_trials']} 个。","",
              "A：分析后单次编辑；B：结构与效果验证、最多两次编辑；C：B 的规则加适用工具回退。三组共用首次候选，相同输入、指令与检查的模型操作在试次内复用。","",
              baseline_note,"",

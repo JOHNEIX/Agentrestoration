@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-23",
+  "passed": 151,
+  "result": "151 passed in 114.85s",
+  "command": ".venv/Scripts/python.exe -m pytest -q --basetemp=F:/Agentrestoration/.cache/pytest_multitask_full_20261123 -p no:cacheprovider --tb=short",
+  "scope": "System and experiment tests before real calls"
+}

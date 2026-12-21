@@ -1,0 +1,132 @@
+{
+  "perceptual": {
+    "groups": {
+      "A": {
+        "trials": 60,
+        "scenes": 20,
+        "mean_lpips": 0.11582599220176537,
+        "mean_gain_vs_input": 0.14828779480109613,
+        "ci": [
+          0.10082234790859124,
+          0.13180803172600764
+        ],
+        "worse_than_input": 6
+      },
+      "B": {
+        "trials": 60,
+        "scenes": 20,
+        "mean_lpips": 0.11758198676009975,
+        "mean_gain_vs_input": 0.14653180024276177,
+        "ci": [
+          0.10207138013715546,
+          0.13391306127111113
+        ],
+        "worse_than_input": 5
+      },
+      "C": {
+        "trials": 60,
+        "scenes": 20,
+        "mean_lpips": 0.11758198676009975,
+        "mean_gain_vs_input": 0.14653180024276177,
+        "ci": [
+          0.10207138013715546,
+          0.13391306127111113
+        ],
+        "worse_than_input": 5
+      }
+    },
+    "paired": {
+      "B-A": {
+        "mean_delta": 0.0017559945583343506,
+        "ci": [
+          -0.0035272471606731413,
+          0.008795230835676193
+        ],
+        "scenes": 20,
+        "wins": 1,
+        "ties": 18,
+        "losses": 1
+      },
+      "C-B": {
+        "mean_delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "scenes": 20,
+        "wins": 0,
+        "ties": 20,
+        "losses": 0
+      }
+    }
+  },
+  "rescue": {
+    "total_trials": 60,
+    "B_not_accepted": 2,
+    "rescued": 0,
+    "rescue_rate_among_B_failures": 0.0,
+    "rescue_rate_all": 0.0,
+    "both_metrics_better": 0,
+    "both_metrics_worse": 0,
+    "both_metrics_equal": 60,
+    "risk": {
+      "A": {
+        "trials": 60,
+        "psnr_degraded": 49,
+        "psnr_degraded_rate": 0.8166666666666667,
+        "psnr_drop_over_1db": 49,
+        "worst_delta_psnr": -14.533997005587219,
+        "bottom_10pct_mean_delta_psnr": -13.963655262464192
+      },
+      "B": {
+        "trials": 60,
+        "psnr_degraded": 47,
+        "psnr_degraded_rate": 0.7833333333333333,
+        "psnr_drop_over_1db": 47,
+        "worst_delta_psnr": -15.126158000040913,
+        "bottom_10pct_mean_delta_psnr": -13.681163195361185
+      },
+      "C": {
+        "trials": 60,
+        "psnr_degraded": 47,
+        "psnr_degraded_rate": 0.7833333333333333,
+        "psnr_drop_over_1db": 47,
+        "worst_delta_psnr": -15.126158000040913,
+        "bottom_10pct_mean_delta_psnr": -13.681163195361185
+      }
+    }
+  },
+  "human_review": {
+    "unique_outputs": 64,
+    "unique_annotated": 0,
+    "groups": {
+      "A": {
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0,
+        "pending": 60,
+        "known": 0,
+        "total": 60,
+        "content_error_rate": null
+      },
+      "B": {
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0,
+        "pending": 60,
+        "known": 0,
+        "total": 60,
+        "content_error_rate": null
+      },
+      "C": {
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0,
+        "pending": 60,
+        "known": 0,
+        "total": 60,
+        "content_error_rate": null
+      }
+    }
+  }
+}

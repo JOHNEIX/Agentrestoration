@@ -1,0 +1,294 @@
+{
+  "groups": {
+    "A": {
+      "trials": 60,
+      "metric_trials": 60,
+      "metric_scenes": 20,
+      "perfect_trials": 0,
+      "mean": {
+        "psnr": 20.348804258374315,
+        "ssim": 0.6435071196577772,
+        "delta_psnr": -5.20555972041154,
+        "delta_ssim": -0.18218778820929832
+      },
+      "psnr_ci": [
+        18.714253926671066,
+        22.05079956711749
+      ],
+      "ssim_ci": [
+        0.5863736187639104,
+        0.7043342313742198
+      ],
+      "degraded_trials": 49,
+      "accepted": null,
+      "original_returns": 0,
+      "equivalent_images": 60,
+      "equivalent_vlm": 60,
+      "tools": 0,
+      "mean_equivalent_seconds": 28.584600000001227
+    },
+    "B": {
+      "trials": 60,
+      "metric_trials": 60,
+      "metric_scenes": 20,
+      "perfect_trials": 0,
+      "mean": {
+        "psnr": 20.639188935717005,
+        "ssim": 0.6521982580812666,
+        "delta_psnr": -4.915175043068853,
+        "delta_ssim": -0.1734966497858088
+      },
+      "psnr_ci": [
+        19.238645892066295,
+        22.19469587157035
+      ],
+      "ssim_ci": [
+        0.5977651198263308,
+        0.7110847036129406
+      ],
+      "degraded_trials": 47,
+      "accepted": 58,
+      "original_returns": 2,
+      "equivalent_images": 64,
+      "equivalent_vlm": 124,
+      "tools": 0,
+      "mean_equivalent_seconds": 39.870933333330804
+    },
+    "C": {
+      "trials": 60,
+      "metric_trials": 60,
+      "metric_scenes": 20,
+      "perfect_trials": 0,
+      "mean": {
+        "psnr": 20.639188935717005,
+        "ssim": 0.6521982580812666,
+        "delta_psnr": -4.915175043068853,
+        "delta_ssim": -0.1734966497858088
+      },
+      "psnr_ci": [
+        19.238645892066295,
+        22.19469587157035
+      ],
+      "ssim_ci": [
+        0.5977651198263308,
+        0.7110847036129406
+      ],
+      "degraded_trials": 47,
+      "accepted": 58,
+      "original_returns": 2,
+      "equivalent_images": 64,
+      "equivalent_vlm": 124,
+      "tools": 0,
+      "mean_equivalent_seconds": 39.92731666666295
+    }
+  },
+  "paired": {
+    "B-A": {
+      "scenes": 20,
+      "trials": 60,
+      "mean_delta_psnr": 0.2903846773426863,
+      "mean_delta_ssim": 0.008691138423489477,
+      "psnr_ci": [
+        0.0,
+        0.8182278593997147
+      ],
+      "ssim_ci": [
+        0.0,
+        0.024310345604612864
+      ],
+      "wins": 2,
+      "ties": 18,
+      "losses": 0,
+      "per_scene": {
+        "rain100l_10": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_13": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_17": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_26": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_3": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_34": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_44": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_50": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_55": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_57": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_64": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_68": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_70": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_75": {
+          "psnr": 4.749170094286842,
+          "ssim": 0.13856137515267816
+        },
+        "rain100l_80": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_82": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_84": {
+          "psnr": 1.0585234525668845,
+          "ssim": 0.03526139331711139
+        },
+        "rain100l_88": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_9": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_95": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        }
+      }
+    },
+    "C-B": {
+      "scenes": 20,
+      "trials": 60,
+      "mean_delta_psnr": 0.0,
+      "mean_delta_ssim": 0.0,
+      "psnr_ci": [
+        0.0,
+        0.0
+      ],
+      "ssim_ci": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 20,
+      "losses": 0,
+      "per_scene": {
+        "rain100l_10": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_13": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_17": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_26": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_3": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_34": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_44": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_50": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_55": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_57": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_64": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_68": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_70": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_75": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_80": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_82": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_84": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_88": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_9": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        },
+        "rain100l_95": {
+          "psnr": 0.0,
+          "ssim": 0.0
+        }
+      }
+    }
+  },
+  "completed_trials": 60,
+  "failed_trials": 0,
+  "planned_trials": 60,
+  "actual_requests": {
+    "image": 64,
+    "vlm": 124
+  },
+  "actual_tools": 0,
+  "recovered_trials": 0
+}

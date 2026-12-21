@@ -1,0 +1,19 @@
+{
+  "seed": 20261112,
+  "repeats": 3,
+  "runs": [
+    {
+      "dataset": "sots",
+      "directory": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be"
+    },
+    {
+      "dataset": "rain100l",
+      "directory": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da"
+    },
+    {
+      "dataset": "lol_v1",
+      "directory": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50"
+    }
+  ],
+  "note": "CBSD68 is retained as the prior denoising experiment; this batch adds three datasets."
+}

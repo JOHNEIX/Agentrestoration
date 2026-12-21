@@ -1,0 +1,529 @@
+{
+  "selection": "Exclude entire paired trial when B.output_is_input is true",
+  "aggregation": "Mean retained repeats within scene, then equal-weight mean across scenes",
+  "total_trial_count": 45,
+  "retained_trial_count": 29,
+  "excluded_trial_count": 16,
+  "excluded": [
+    {
+      "scene": "lol_v1_22",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "cfeac2b230334c22cd2dbf2b1425274a9acf5958fd109a253c1097a8152a1066"
+    },
+    {
+      "scene": "lol_v1_22",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "cfeac2b230334c22cd2dbf2b1425274a9acf5958fd109a253c1097a8152a1066"
+    },
+    {
+      "scene": "lol_v1_23",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "ef88c386d51b118f7cf481f6517818684fd341b987240044aba7c587319ac947"
+    },
+    {
+      "scene": "lol_v1_23",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "ef88c386d51b118f7cf481f6517818684fd341b987240044aba7c587319ac947"
+    },
+    {
+      "scene": "lol_v1_23",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "ef88c386d51b118f7cf481f6517818684fd341b987240044aba7c587319ac947"
+    },
+    {
+      "scene": "lol_v1_493",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "2df1b64dbab03cd8a5b5c33e88ce795e0695eb1acd64c9e9fd5d9695d39d73dc"
+    },
+    {
+      "scene": "lol_v1_493",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "2df1b64dbab03cd8a5b5c33e88ce795e0695eb1acd64c9e9fd5d9695d39d73dc"
+    },
+    {
+      "scene": "lol_v1_493",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "2df1b64dbab03cd8a5b5c33e88ce795e0695eb1acd64c9e9fd5d9695d39d73dc"
+    },
+    {
+      "scene": "lol_v1_55",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "b981ca480314ace8ba81e8ee8e3e2107823d02099c3c44270df924f197a15bf0"
+    },
+    {
+      "scene": "lol_v1_55",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "b981ca480314ace8ba81e8ee8e3e2107823d02099c3c44270df924f197a15bf0"
+    },
+    {
+      "scene": "lol_v1_665",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a0a5def7924ddf0cfd85490bb004f75023a315a7f0e1548a8deea1a89926cd0f"
+    },
+    {
+      "scene": "lol_v1_665",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a0a5def7924ddf0cfd85490bb004f75023a315a7f0e1548a8deea1a89926cd0f"
+    },
+    {
+      "scene": "lol_v1_665",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a0a5def7924ddf0cfd85490bb004f75023a315a7f0e1548a8deea1a89926cd0f"
+    },
+    {
+      "scene": "lol_v1_778",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "19977d65f50a40e42ce3c5e3291ccda6f041f7838293381bcdd2367b8ef2c057"
+    },
+    {
+      "scene": "lol_v1_778",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "19977d65f50a40e42ce3c5e3291ccda6f041f7838293381bcdd2367b8ef2c057"
+    },
+    {
+      "scene": "lol_v1_778",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "19977d65f50a40e42ce3c5e3291ccda6f041f7838293381bcdd2367b8ef2c057"
+    }
+  ],
+  "retained": [
+    {
+      "scene": "lol_v1_1",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_1",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_1",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_111",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_111",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_111",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_146",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_146",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_146",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_179",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_179",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_179",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_22",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_547",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_547",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_547",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_55",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_669",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_669",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_669",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_748",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_748",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_748",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_780",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_780",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_780",
+      "repeat": 3
+    },
+    {
+      "scene": "lol_v1_79",
+      "repeat": 1
+    },
+    {
+      "scene": "lol_v1_79",
+      "repeat": 2
+    },
+    {
+      "scene": "lol_v1_79",
+      "repeat": 3
+    }
+  ],
+  "full": {
+    "A": {
+      "trials": 45,
+      "scenes": 15,
+      "metrics": {
+        "psnr": {
+          "mean": 13.112009824311752,
+          "trial_mean": 13.11200982431175,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            11.503649306367379,
+            14.895879064521603
+          ]
+        },
+        "ssim": {
+          "mean": 0.514991196717715,
+          "trial_mean": 0.5149911967177151,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            0.44242399641693664,
+            0.5897695375785628
+          ]
+        },
+        "lpips": {
+          "mean": 0.25807548777924644,
+          "trial_mean": 0.25807548777924644,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            0.2207577008133133,
+            0.29590113322354017
+          ]
+        }
+      }
+    },
+    "B": {
+      "trials": 45,
+      "scenes": 15,
+      "metrics": {
+        "psnr": {
+          "mean": 11.398374371908954,
+          "trial_mean": 11.398374371908956,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            9.252414391330225,
+            13.641218103240568
+          ]
+        },
+        "ssim": {
+          "mean": 0.4025434460488326,
+          "trial_mean": 0.40254344604883263,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            0.28741556755495445,
+            0.5144247831729073
+          ]
+        },
+        "lpips": {
+          "mean": 0.39146911054849626,
+          "trial_mean": 0.39146911054849626,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            0.28564417819596005,
+            0.505323343343205
+          ]
+        }
+      }
+    },
+    "C": {
+      "trials": 45,
+      "scenes": 15,
+      "metrics": {
+        "psnr": {
+          "mean": 14.185323283116693,
+          "trial_mean": 14.185323283116691,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            11.560551120686972,
+            17.21228848217636
+          ]
+        },
+        "ssim": {
+          "mean": 0.5152948968072505,
+          "trial_mean": 0.5152948968072506,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            0.3916767651739763,
+            0.638564322461628
+          ]
+        },
+        "lpips": {
+          "mean": 0.3139257873098055,
+          "trial_mean": 0.3139257873098055,
+          "valid_trials": 45,
+          "scenes": 15,
+          "ci": [
+            0.22460636357880304,
+            0.4191259337051047
+          ]
+        }
+      }
+    }
+  },
+  "filtered": {
+    "A": {
+      "trials": 29,
+      "scenes": 11,
+      "metrics": {
+        "psnr": {
+          "mean": 13.346312230335771,
+          "trial_mean": 13.7641891034312,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            11.306975360152522,
+            15.607005505214245
+          ]
+        },
+        "ssim": {
+          "mean": 0.5543070164055334,
+          "trial_mean": 0.5617315849483177,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            0.4771946119585205,
+            0.6413584052614051
+          ]
+        },
+        "lpips": {
+          "mean": 0.23701935622728232,
+          "trial_mean": 0.2283802461521379,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            0.19862165477578383,
+            0.2768318992051662
+          ]
+        }
+      }
+    },
+    "B": {
+      "trials": 29,
+      "scenes": 11,
+      "metrics": {
+        "psnr": {
+          "mean": 13.310331342689677,
+          "trial_mean": 13.723245334730471,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            11.302635872198909,
+            15.558107798168612
+          ]
+        },
+        "ssim": {
+          "mean": 0.5547433195106349,
+          "trial_mean": 0.562228067792054,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            0.4773469053319013,
+            0.6416033459063879
+          ]
+        },
+        "lpips": {
+          "mean": 0.23702374394192838,
+          "trial_mean": 0.22838523906880412,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            0.19862176446865,
+            0.2768320088980324
+          ]
+        }
+      }
+    },
+    "C": {
+      "trials": 29,
+      "scenes": 11,
+      "metrics": {
+        "psnr": {
+          "mean": 13.310331342689677,
+          "trial_mean": 13.723245334730471,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            11.302635872198909,
+            15.558107798168612
+          ]
+        },
+        "ssim": {
+          "mean": 0.5547433195106349,
+          "trial_mean": 0.562228067792054,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            0.4773469053319013,
+            0.6416033459063879
+          ]
+        },
+        "lpips": {
+          "mean": 0.23702374394192838,
+          "trial_mean": 0.22838523906880412,
+          "valid_trials": 29,
+          "scenes": 11,
+          "ci": [
+            0.19862176446865,
+            0.2768320088980324
+          ]
+        }
+      }
+    }
+  },
+  "paired": {
+    "B-A": {
+      "psnr": {
+        "mean_delta": -0.0359808876460944,
+        "ci": [
+          -0.1079426629382832,
+          0.0
+        ],
+        "scenes": 11,
+        "trials": 29
+      },
+      "ssim": {
+        "mean_delta": 0.00043630310510163597,
+        "ci": [
+          0.0,
+          0.0013089093153049079
+        ],
+        "scenes": 11,
+        "trials": 29
+      },
+      "lpips": {
+        "mean_delta": 4.387714646079323e-06,
+        "ci": [
+          0.0,
+          1.316314393823797e-05
+        ],
+        "scenes": 11,
+        "trials": 29
+      }
+    },
+    "C-B": {
+      "psnr": {
+        "mean_delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "scenes": 11,
+        "trials": 29
+      },
+      "ssim": {
+        "mean_delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "scenes": 11,
+        "trials": 29
+      },
+      "lpips": {
+        "mean_delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "scenes": 11,
+        "trials": 29
+      }
+    }
+  },
+  "source": {
+    "results_sha256": "8b6a48142d085293d717220007adde684555ab993a74ddd062268adb7d621ef0",
+    "manifest_sha256": "dbd482c21e7d6cc90c7d84931d519789ff3cc01e05950c4a0ccf570ddd75c6fd",
+    "scored_rows_sha256": "3785e24eb4012b4c2e08559768573c148722bd369ed6717c69795dde6b73a36c",
+    "lpips": {
+      "metric": "LPIPS",
+      "network": "alex",
+      "version": "0.1",
+      "package_version": "0.1.4",
+      "torch_version": "2.15.0+cpu",
+      "torchvision_version": "0.29.2",
+      "backbone": "AlexNet_Weights.IMAGENET1K_V1",
+      "backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "device": "cpu",
+      "dtype": "float32",
+      "normalization": "RGB / 127.5 - 1",
+      "spatial": false,
+      "eval_mode": true,
+      "image_size": "same evaluation copy as PSNR/SSIM; no extra resizing",
+      "source": "https://github.com/richzhang/PerceptualSimilarity"
+    },
+    "code_sha256": "5c21f9f517851ef7912efde5c4889abdb59c8c1c5a71373a36919c16ac52bcda"
+  },
+  "restoration_api_calls": 0,
+  "vlm_api_calls": 0
+}

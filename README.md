@@ -183,3 +183,5 @@ $env:PYTHONPATH='src'
 系统文档：[项目结构](项目结构.md)、[需求文档](需求文档.md)、[开发方案](开发方案.md)。实验二和专用工具验证见 [实验目录](experiments/README.md)。
 
 实验二采用 20 个高斯噪声场景、每场景 3 次重复，比较单次编辑、验证重试和工具回退。本轮保留 A 首次候选并重跑 B/C，报告包含 PSNR、SSIM、LPIPS、接受与回退情况、调用量、耗时和人工标注。详见 [实验方案与流程](experiments/experiment2/README.md) 和 [结果解读](experiments/experiment2/results/experiment2_20261122_222733_5d9a17/结论.md)。
+
+多退化扩展实验增加 SOTS 去雾、Rain100L 去雨与 LOL-v1 低光增强，沿用 A/B/C 对比并按数据集分别统计。SOTS、Rain100L 各 20 个场景，LOL-v1 使用全部 15 个测试场景，每场景重复 3 次。C 组分别配置 DehazeFormer、关闭工具、Retinexformer。[多数据集汇总报告](experiments/experiment2/results/multidataset_20261123_163519_518a70/report.md) 提供质量指标、接受情况和分数据集报告入口。运行命令：`.\.venv\Scripts\python.exe experiments/run_multidataset.py`。

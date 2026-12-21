@@ -16,6 +16,14 @@
 .\.venv\Scripts\python.exe experiments/run_experiment2.py
 ```
 
+## 多退化扩展实验
+
+多退化扩展实验通过 `run_multidataset.py` 执行 SOTS 去雾、Rain100L 去雨和 LOL-v1 低光增强，沿用实验二的 A/B/C 分组与评价。SOTS、Rain100L 各 20 个场景，LOL-v1 使用全部 15 个测试场景，每场景重复三次。[汇总报告](experiment2/results/multidataset_20261123_163519_518a70/report.md) 包含分数据集质量指标与各报告入口。
+
+```powershell
+.\.venv\Scripts\python.exe experiments/run_multidataset.py
+```
+
 ## 专用工具验证
 
 保留 Restormer、Retinexformer、DehazeFormer 的真实推理记录及单工具验证入口。

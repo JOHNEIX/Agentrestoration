@@ -1,0 +1,51 @@
+[
+  {
+    "dataset": "sots",
+    "scenes": 20,
+    "trials": 60,
+    "unique_metric_outputs_recomputed": 87,
+    "actual_requests": {
+      "image": 91,
+      "vlm": 179
+    },
+    "selected_tools": {
+      "DehazeFormer": 28
+    },
+    "tool_starts": 28,
+    "shared_first_candidates": true,
+    "budgets_verified": true,
+    "output_hashes_verified": true
+  },
+  {
+    "dataset": "rain100l",
+    "scenes": 20,
+    "trials": 60,
+    "unique_metric_outputs_recomputed": 64,
+    "actual_requests": {
+      "image": 64,
+      "vlm": 124
+    },
+    "selected_tools": {},
+    "tool_starts": 0,
+    "shared_first_candidates": true,
+    "budgets_verified": true,
+    "output_hashes_verified": true
+  },
+  {
+    "dataset": "lol_v1",
+    "scenes": 15,
+    "trials": 45,
+    "unique_metric_outputs_recomputed": 55,
+    "actual_requests": {
+      "image": 62,
+      "vlm": 123
+    },
+    "selected_tools": {
+      "Retinexformer": 16
+    },
+    "tool_starts": 16,
+    "shared_first_candidates": true,
+    "budgets_verified": true,
+    "output_hashes_verified": true
+  }
+]

@@ -1,0 +1,587 @@
+[
+  {
+    "scene": "lol_v1_22",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\22.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\22.png",
+    "input_sha256": "7cf9d3f9ac01336c6249afd2ea5389e6bf588df7f27eb3cf5124e6f0394e30b6",
+    "reference_sha256": "7342c992ede8d4e082c58769373bdbc78d71410bc848e597e56f1ef85270a5e0",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "22",
+      "gradient_correlation": 0.7092841216754775,
+      "input_mean": 19.32829027777778,
+      "reference_mean": 134.77748333333332
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 6.107119911956909,
+      "ssim": 0.1837866931890022,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_22.png"
+    }
+  },
+  {
+    "scene": "lol_v1_1",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\1.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\1.png",
+    "input_sha256": "12f3b5d4c3823dbf2503e825944213974248e788726b6f7aebb275b644c76c89",
+    "reference_sha256": "e47ae1d4a84c19cabdc1092a4bab1f8c99f7909e9783ba2930580d7f2cf7a856",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1",
+      "gradient_correlation": 0.8649725856024056,
+      "input_mean": 24.924594444444445,
+      "reference_mean": 123.80460277777777
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 7.2193280710565455,
+      "ssim": 0.23088411311695986,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_1.png"
+    }
+  },
+  {
+    "scene": "lol_v1_23",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\23.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\23.png",
+    "input_sha256": "76921fb9387b71a2d2f69ed2895425d401c418ed767dd533d590878caa92d53b",
+    "reference_sha256": "0ae69022f3e425461d9e29c3de17b7266dd489b3fb851f20190fa62f0b108031",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "23",
+      "gradient_correlation": 0.5087843525435757,
+      "input_mean": 9.28443888888889,
+      "reference_mean": 145.97746666666666
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 4.64645624240439,
+      "ssim": 0.07748343026990212,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_23.png"
+    }
+  },
+  {
+    "scene": "lol_v1_669",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\669.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\669.png",
+    "input_sha256": "d89c9566f9c867eec4942e37b3d7c200b72f47877c761e49711702ad9bbb2d05",
+    "reference_sha256": "2ad42c19775e0e08bcfcd8e11ef05f8306a448c17654cd377438a6e995112534",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "669",
+      "gradient_correlation": 0.5031358956990735,
+      "input_mean": 17.242405555555557,
+      "reference_mean": 130.06971388888888
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 6.747429650992014,
+      "ssim": 0.1846423698828724,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_669.png"
+    }
+  },
+  {
+    "scene": "lol_v1_780",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\780.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\780.png",
+    "input_sha256": "f78aad566110d3c2efc7dc3ebc086043385af27231f44d3b03780becb492e972",
+    "reference_sha256": "67ee66f4900db3d82b834583f49326ac93cb967f9610db60a075ef9c932a7bed",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "780",
+      "gradient_correlation": 0.8676257611872084,
+      "input_mean": 10.887634722222222,
+      "reference_mean": 65.05714722222223
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 12.124348161401077,
+      "ssim": 0.2954887733321175,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_780.png"
+    }
+  },
+  {
+    "scene": "lol_v1_146",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\146.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\146.png",
+    "input_sha256": "6a955842b2f8dde700487973958ee1f99c43123764d579744b2ff517fac5870e",
+    "reference_sha256": "2384b23a21e8e1e552019324a412345a703ce166227b0df8bc5bd3200df2e9ce",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "146",
+      "gradient_correlation": 0.8429482538159061,
+      "input_mean": 24.23627638888889,
+      "reference_mean": 135.83221527777778
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 6.629548083602939,
+      "ssim": 0.25993862910336724,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_146.png"
+    }
+  },
+  {
+    "scene": "lol_v1_547",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\547.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\547.png",
+    "input_sha256": "cafe00e2a3b0063696ab7aae46148c540797ab029f7374d25c05ad90a9015b38",
+    "reference_sha256": "bb1c9a160338a61d1f49003f045dcd269e53143d7e1a70c2d0956b22f18859de",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "547",
+      "gradient_correlation": 0.46271124995005414,
+      "input_mean": 15.66618888888889,
+      "reference_mean": 100.1156
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 8.977614295529648,
+      "ssim": 0.21095429143414202,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_547.png"
+    }
+  },
+  {
+    "scene": "lol_v1_665",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\665.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\665.png",
+    "input_sha256": "a4c456b2d579d06506525eee05376ab7595a995fa01bc45314a917e2ebf78c30",
+    "reference_sha256": "0811a6a47f00c7c4da1ae1f3b28dd9705e78a0fa966d8d34c56fea067e1f5d02",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "665",
+      "gradient_correlation": 0.5470645428218982,
+      "input_mean": 7.568383333333333,
+      "reference_mean": 117.82518194444444
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 6.816831467070439,
+      "ssim": 0.07774052223758841,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_665.png"
+    }
+  },
+  {
+    "scene": "lol_v1_111",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\111.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\111.png",
+    "input_sha256": "5f10ef298a617c239e0728610a565416b4503ed40384cc9710e8bbd55f22ef47",
+    "reference_sha256": "35f002dcc27712b1662e764c75326e7576205ca191440ae31b5ae98d999f530a",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "111",
+      "gradient_correlation": 0.657365975263733,
+      "input_mean": 19.605506944444443,
+      "reference_mean": 149.01483333333334
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 5.612231218325908,
+      "ssim": 0.18732563916134337,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_111.png"
+    }
+  },
+  {
+    "scene": "lol_v1_748",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\748.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\748.png",
+    "input_sha256": "325c720df5669e37b9f192bfa9a60add144b82e5e68d9f684c0010a0047b0056",
+    "reference_sha256": "76df8a51b327ed2ca0867f9111f1bd6393e890894845689b3700b8adf1588e5e",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "748",
+      "gradient_correlation": 0.6971454346460725,
+      "input_mean": 12.598481944444444,
+      "reference_mean": 89.82481666666666
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 9.961986144136606,
+      "ssim": 0.1845132148783523,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_748.png"
+    }
+  },
+  {
+    "scene": "lol_v1_493",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\493.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\493.png",
+    "input_sha256": "d196959186cb53980d2138ef13a5dd18840e613c0296c6c7b9a720fde3e0a37d",
+    "reference_sha256": "2e48ec4965f096d02c92a0b562c452d728cd0ee2200b78076b7a15eaa00daf93",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "493",
+      "gradient_correlation": 0.3628998134690756,
+      "input_mean": 6.621369444444444,
+      "reference_mean": 62.549277777777775
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 10.891508216598096,
+      "ssim": 0.196550459783583,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_493.png"
+    }
+  },
+  {
+    "scene": "lol_v1_79",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\79.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\79.png",
+    "input_sha256": "09de3b7526bcddedc8b24317592632f4007c989a79e2ada173424dbbf91f35f2",
+    "reference_sha256": "065fdc7f79a0fcce86b79e169ebd536a7ec98c1912343c5bd4deae99027bb175",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "79",
+      "gradient_correlation": 0.7518970155845184,
+      "input_mean": 22.177355555555554,
+      "reference_mean": 160.12620833333332
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 5.089885359333137,
+      "ssim": 0.19743791702741786,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_79.png"
+    }
+  },
+  {
+    "scene": "lol_v1_55",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\55.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\55.png",
+    "input_sha256": "ec184979d51b4aaab7d31a788b9c8cda9d9b26620ae16f70905192e1873aa2eb",
+    "reference_sha256": "e4b4035aad7b2493eb6470b7e26b21d49231c7b4e3dfd8729a747d7e2354d11a",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "55",
+      "gradient_correlation": 0.5153849713760502,
+      "input_mean": 9.295415277777778,
+      "reference_mean": 149.04137777777777
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 4.521206275586152,
+      "ssim": 0.07695832410042484,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_55.png"
+    }
+  },
+  {
+    "scene": "lol_v1_778",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\778.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\778.png",
+    "input_sha256": "26667c53ff5d97a794c3bfed729a6fb88ed5298e834787b28a21852853a2e830",
+    "reference_sha256": "4d414e32e8dc885901bbde91bf679db3ae1f6646f13616177c62fa92eeb28077",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "778",
+      "gradient_correlation": 0.7863738503190422,
+      "input_mean": 7.306834722222222,
+      "reference_mean": 87.23929305555555
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 8.877230625138132,
+      "ssim": 0.07767594492527595,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_778.png"
+    }
+  },
+  {
+    "scene": "lol_v1_179",
+    "dataset": "lol_v1",
+    "dataset_label": "LOL-v1 低光增强",
+    "input": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\low\\179.png",
+    "reference": "F:\\Agentrestoration\\.cache\\datasets\\LOL-v1\\test\\high\\179.png",
+    "input_sha256": "57897f167aa7fb5d3dc0759b4406c038023d97a6dd154bb9e5cf28043bdea75c",
+    "reference_sha256": "8c65ac7c4398920a47edca40e7a1cf6f4bf0e5c051db96e59045ab2e54d5f2de",
+    "dimensions": [
+      600,
+      400
+    ],
+    "requirement": "增强低光图像，使暗处内容清晰可见，保持自然曝光和颜色，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "179",
+      "gradient_correlation": 0.8901041138482009,
+      "input_mean": 20.447706944444445,
+      "reference_mean": 72.4320513888889
+    },
+    "input_metrics": {
+      "original_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 12.377198325539148,
+      "ssim": 0.42968899449169795,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_179.png"
+    }
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "scene": "sots_1747",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1747_0.8_0.16.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1747_0.8_0.16.jpg",
+    "input_sha256": "f75ecc31fc431e627d92b578ea5c609ccea754458a7eb084b2dfd11c34297414",
+    "reference_sha256": "784eba5bf372755c85485030171c3e02bb16da0396e56008a0a81594680d2789",
+    "dimensions": [
+      548,
+      308
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1747",
+      "gradient_correlation": 0.9464031315108095,
+      "input_mean": 161.79380746990236,
+      "reference_mean": 130.1268149429646
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        308
+      ],
+      "reference_size": [
+        548,
+        308
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 13.735641492584335,
+      "ssim": 0.7737890131613234,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1747.png"
+    }
+  },
+  {
+    "scene": "sots_1855",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1855_0.9_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1855_0.9_0.08.jpg",
+    "input_sha256": "f86265ee11ae31c62bc18ee9ad6ee19fd82da517bb3e5bf0c755dcd519457bd6",
+    "reference_sha256": "216d40c843d44cce93353f1eeb9bff779165a8e7a632d087f920c4162778dace",
+    "dimensions": [
+      548,
+      572
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1855",
+      "gradient_correlation": 0.9775669802343767,
+      "input_mean": 172.8639490071972,
+      "reference_mean": 158.69765878889967
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        572
+      ],
+      "reference_size": [
+        548,
+        572
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 21.77518947259938,
+      "ssim": 0.926965548193878,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1855.png"
+    }
+  },
+  {
+    "scene": "sots_0188",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0188_0.85_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0188_0.85_0.08.jpg",
+    "input_sha256": "82c6b483227f86645de78330a562e224f262f5582226d338fefc8f322d31dd2a",
+    "reference_sha256": "79f7229058f2c1c37cf4c61582e261a449414942dfe33b847a2d5754a32ed411",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0188",
+      "gradient_correlation": 0.9674138074656794,
+      "input_mean": 128.3571785014055,
+      "reference_mean": 107.55016919424563
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 20.751755106099846,
+      "ssim": 0.9319111998734894,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0188.png"
+    }
+  },
+  {
+    "scene": "sots_1877",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1877_0.9_0.12.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1877_0.9_0.12.jpg",
+    "input_sha256": "a11b8c7e49246f006bbaa62f8bd36713fdfa6cd494cb99afb63ba538138e13cc",
+    "reference_sha256": "d09ae5a2f417cb1277c2ec91684a1c02330550bbac6551360613dafc22449265",
+    "dimensions": [
+      548,
+      408
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1877",
+      "gradient_correlation": 0.9609604925223393,
+      "input_mean": 163.41609566576022,
+      "reference_mean": 128.39217326224895
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        408
+      ],
+      "reference_size": [
+        548,
+        408
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 14.411422732970449,
+      "ssim": 0.7609499968101684,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1877.png"
+    }
+  },
+  {
+    "scene": "sots_1927",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1927_0.9_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1927_0.9_0.08.jpg",
+    "input_sha256": "e63183222980b5536c8395f5484caf885f2b030bd484c6b283a96fcb600564a2",
+    "reference_sha256": "6d7242598b5687999d5702932fb798e4134b5483f5b8bc20909f9618b458c30c",
+    "dimensions": [
+      548,
+      408
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1927",
+      "gradient_correlation": 0.9519141523896563,
+      "input_mean": 137.0893713324746,
+      "reference_mean": 112.60212418300654
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        408
+      ],
+      "reference_size": [
+        548,
+        408
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 18.59778153409769,
+      "ssim": 0.8719731209893528,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1927.png"
+    }
+  },
+  {
+    "scene": "sots_0059",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0059_0.9_0.12.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0059_0.9_0.12.jpg",
+    "input_sha256": "69a5c93d6840c5f1f1fe4d6b9d9cf4f0923297d1bfdee48a6844629da2ed7c30",
+    "reference_sha256": "947aff25d11e736b4839c21153b423564c7999d132c66141f6974e9012b6d9ee",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0059",
+      "gradient_correlation": 0.9688889117959959,
+      "input_mean": 164.30775340750714,
+      "reference_mean": 134.3862678052583
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 16.52278149461499,
+      "ssim": 0.8716852947011722,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0059.png"
+    }
+  },
+  {
+    "scene": "sots_1923",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1923_0.9_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1923_0.9_0.08.jpg",
+    "input_sha256": "3a3fcd46462c36bc654363c471aa284463e6dd26afbe40cb1d40062ef93cdd6e",
+    "reference_sha256": "a8151e3a719d20d49eefeff136ea3678703eafaefe878c050bd8a4685984555b",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1923",
+      "gradient_correlation": 0.9716040874382766,
+      "input_mean": 139.8668813337113,
+      "reference_mean": 110.62133560106773
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 17.496041701947433,
+      "ssim": 0.8638243136455562,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1923.png"
+    }
+  },
+  {
+    "scene": "sots_0267",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0267_0.9_0.16.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0267_0.9_0.16.jpg",
+    "input_sha256": "d74f7eff15498e067cee53ad77587fdafb06e7e7e302e9cc1c00a00d3cd641a7",
+    "reference_sha256": "34a89b3e658682434589f92788a9cf2b8dacdbcd90ea83a99c0ed4da0ec75682",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0267",
+      "gradient_correlation": 0.9304156427680668,
+      "input_mean": 157.21447216119813,
+      "reference_mean": 116.06816638319987
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 14.586747259058214,
+      "ssim": 0.8235938317523357,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0267.png"
+    }
+  },
+  {
+    "scene": "sots_1027",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1027_0.8_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1027_0.8_0.08.jpg",
+    "input_sha256": "66160040d04b3b3737b7848590f5fbdebbf457869ecf38db785fe118372684bd",
+    "reference_sha256": "745313eb277301a42a242e74a28fd521a17be479e9993de5ea76c2c68d3af3cd",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1027",
+      "gradient_correlation": 0.9773339158879765,
+      "input_mean": 112.34877193914913,
+      "reference_mean": 82.815903077977
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 17.160880276556345,
+      "ssim": 0.7977277379611273,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1027.png"
+    }
+  },
+  {
+    "scene": "sots_0245",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0245_1_0.2.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0245_1_0.2.jpg",
+    "input_sha256": "ecb1ecc1d5bb03b175087e105a359a17c7119d58009493d6e4416fd8627b9d63",
+    "reference_sha256": "d8f7acb5826c90c45d75c4aa61fbafcb11ee467766a974cdc2151a88c286dfdf",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0245",
+      "gradient_correlation": 0.945638573308718,
+      "input_mean": 178.32116493043253,
+      "reference_mean": 128.06258415420595
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 12.516937989987136,
+      "ssim": 0.7640232908452864,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0245.png"
+    }
+  },
+  {
+    "scene": "sots_0268",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0268_0.9_0.16.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0268_0.9_0.16.jpg",
+    "input_sha256": "47c01a608cfb9aab083359026f7de45ad63ff8ad403112916a7c18c3981a375c",
+    "reference_sha256": "5b76967f4ccadbb046dbf4f1370d46c63253a8a7ac93a71acafe836d810f843d",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0268",
+      "gradient_correlation": 0.952151267558854,
+      "input_mean": 159.3750059055583,
+      "reference_mean": 113.97638514870197
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 13.520515955302049,
+      "ssim": 0.7601110876194954,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0268.png"
+    }
+  },
+  {
+    "scene": "sots_0071",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0071_0.8_0.2.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0071_0.8_0.2.jpg",
+    "input_sha256": "59c7b7a5976b33b97ae11082e7e3e9109c2a036f03616040c949a3d70ee69977",
+    "reference_sha256": "0fcb4682bfb8e834d45d975399640d065f404521a8986641aa2609fa3421584d",
+    "dimensions": [
+      548,
+      408
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0071",
+      "gradient_correlation": 0.9658884858904714,
+      "input_mean": 151.0137934735938,
+      "reference_mean": 122.1262940699394
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        408
+      ],
+      "reference_size": [
+        548,
+        408
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 15.878325164374116,
+      "ssim": 0.8042868263126518,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0071.png"
+    }
+  },
+  {
+    "scene": "sots_0145",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0145_0.8_0.12.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0145_0.8_0.12.jpg",
+    "input_sha256": "9a4b5971e4a4420f17b0bc8126b604932f94b0ac5088879b853196870948001a",
+    "reference_sha256": "379994526270ea9b6977d11b92eefb2d3e9667a84689288c85164407c213c88a",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0145",
+      "gradient_correlation": 0.9617424794022663,
+      "input_mean": 151.5884062079229,
+      "reference_mean": 120.4717655257128
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 16.920595690654704,
+      "ssim": 0.8464895496017708,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0145.png"
+    }
+  },
+  {
+    "scene": "sots_0100",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0100_0.9_0.12.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0100_0.9_0.12.jpg",
+    "input_sha256": "dcf244010cab5c1ed1a6fdadc94cb3dc825e7ac31534b62e3b37c07fef254fc5",
+    "reference_sha256": "4f26bb06abda899bb58eb5a4ce243295c65e64c74d5d6ee1e3a369035340f1f6",
+    "dimensions": [
+      548,
+      408
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0100",
+      "gradient_correlation": 0.9424098211118684,
+      "input_mean": 153.49871338438052,
+      "reference_mean": 122.07802734840895
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        408
+      ],
+      "reference_size": [
+        548,
+        408
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 16.408416115133026,
+      "ssim": 0.8588406296789824,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0100.png"
+    }
+  },
+  {
+    "scene": "sots_0366",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0366_0.9_0.16.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0366_0.9_0.16.jpg",
+    "input_sha256": "50535134e16060b474787cb276d86582bd470db0915fc17b173ce798ef4d98be",
+    "reference_sha256": "e982dd5dafe0f542c04f35b1d2aa5f502ad46d8f36e52f96b8441d81ed52b563",
+    "dimensions": [
+      548,
+      556
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0366",
+      "gradient_correlation": 0.9467421370605847,
+      "input_mean": 157.17610801869452,
+      "reference_mean": 118.81363996394126
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        556
+      ],
+      "reference_size": [
+        548,
+        556
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 15.17697783484512,
+      "ssim": 0.8298002607386245,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0366.png"
+    }
+  },
+  {
+    "scene": "sots_0155",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0155_1_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0155_1_0.08.jpg",
+    "input_sha256": "39600874b9964c46ad7ad39a492de6cb7950d9eefe9eae010cd1fdfc8fe83924",
+    "reference_sha256": "093b1b8c003dd9b148464939c069e447a60cc68d0a49108e9cdaec614d49ae47",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0155",
+      "gradient_correlation": 0.9622428741714103,
+      "input_mean": 154.5679168733612,
+      "reference_mean": 116.84794959015426
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 15.53570721355225,
+      "ssim": 0.8677537999000541,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0155.png"
+    }
+  },
+  {
+    "scene": "sots_1042",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1042_0.95_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1042_0.95_0.08.jpg",
+    "input_sha256": "22ee50a51d73160eb1db67c556021bba867bb2f8c18621222ccafb7f437a126d",
+    "reference_sha256": "014ebb3805e8266e9f96257b91f7d0eaf87306c1565e8305b880586981c86c2d",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1042",
+      "gradient_correlation": 0.976450513660262,
+      "input_mean": 129.13155516972574,
+      "reference_mean": 97.74782084898307
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 17.406967844912906,
+      "ssim": 0.8414610450113091,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1042.png"
+    }
+  },
+  {
+    "scene": "sots_1977",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\1977_0.8_0.08.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\1977_0.8_0.08.jpg",
+    "input_sha256": "c2385e3ecfeae6dbc308d683fb928b481f74b9e81544ef9463d1b610d63088a1",
+    "reference_sha256": "fd6a458a2dfb4e251f75703c9bfd44fc31ce733dafbb4df9f69c57ea56603a72",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "1977",
+      "gradient_correlation": 0.9640905788997473,
+      "input_mean": 129.1701007488248,
+      "reference_mean": 102.24056439420782
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 17.65135153210363,
+      "ssim": 0.8320391310536536,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_1977.png"
+    }
+  },
+  {
+    "scene": "sots_0135",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0135_0.95_0.12.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0135_0.95_0.12.jpg",
+    "input_sha256": "4d4182919eda431564ed8b5d7c1038ed7af1aae475f8bb75258ad6c02e46979e",
+    "reference_sha256": "1a326b2bae62f7b873ccb8d059fa80287639a5241283f21a92f479a076d15c31",
+    "dimensions": [
+      548,
+      412
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0135",
+      "gradient_correlation": 0.9556187103937731,
+      "input_mean": 153.27062073323413,
+      "reference_mean": 116.76668467861951
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        412
+      ],
+      "reference_size": [
+        548,
+        412
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 15.617101850408734,
+      "ssim": 0.8380717414731493,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0135.png"
+    }
+  },
+  {
+    "scene": "sots_0364",
+    "dataset": "sots",
+    "dataset_label": "SOTS 去雾",
+    "input": "F:\\cvlab\\datasets\\test-data\\SOTS\\IN\\0364_0.85_0.12.jpg",
+    "reference": "F:\\cvlab\\datasets\\test-data\\SOTS\\GT\\0364_0.85_0.12.jpg",
+    "input_sha256": "0d2656b18fb09bb653a1bdf0da606761623cd425a63c425fca621420fe83398c",
+    "reference_sha256": "7d607c4008bc6ff1575ac6927ddcf5efd38f76d7365536b5e1e3db6bee74b145",
+    "dimensions": [
+      548,
+      656
+    ],
+    "requirement": "去除图像中的雾，恢复清晰度与自然对比度，保留主要物体、背景、构图和物体位置。",
+    "disable_tools": false,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "0364",
+      "gradient_correlation": 0.9706472315907496,
+      "input_mean": 157.51803583615217,
+      "reference_mean": 129.99495578897395
+    },
+    "input_metrics": {
+      "original_size": [
+        548,
+        656
+      ],
+      "reference_size": [
+        548,
+        656
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 17.16905374275827,
+      "ssim": 0.8570492287925756,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163519_0f55be\\input_metrics\\sots_0364.png"
+    }
+  }
+]

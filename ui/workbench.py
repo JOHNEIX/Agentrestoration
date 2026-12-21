@@ -47,7 +47,7 @@ def main():
     heading, actions = st.columns([5, 1], vertical_alignment="bottom")
     with heading:
         st.html('<div class="eyebrow">AGENTRESTORATION / WORKSPACE</div>')
-        st.title("图像修复工作台")
+        st.title("智能体图像修复")
     with actions:
         exit_pressed = st.button("退出工作台", key="shutdown_workbench", type="primary",
                                  use_container_width=True, disabled=state.running or state.exiting,
@@ -61,7 +61,7 @@ def main():
     if state.exiting:
         st.success("工作台正在退出，可以关闭此页面。再次使用请运行 run_ui.ps1。")
         st.stop()
-    st.html('<div class="intro">选择图片，描述修复目标，查看每一步处理，也可以选择结果继续修改。</div>')
+    st.html('<div class="intro"></div>')
     settings_column, workspace = st.columns([1, 3.55], gap="large")
     left = settings_column.container(border=True, key="settings_panel")
     middle = workspace.container(border=True, key="image_panel")
@@ -168,7 +168,7 @@ def main():
                         st.image(preview_image(candidate["absolute_path"],
                                                checks.get("candidate", []) if show_boxes else []), width="stretch")
                 else:
-                    st.html('<div class="image-empty"><span>✦</span>开始处理后展示修复候选</div>')
+                    st.html('<div class="image-empty"><span></span>开始处理后展示修复候选</div>')
         with detail_slot.container():
             if candidate:
                 st.markdown(f"**{candidate_label(candidate)}**")

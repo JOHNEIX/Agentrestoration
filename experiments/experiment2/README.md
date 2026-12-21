@@ -4,6 +4,36 @@
 
 本次已完成 20 场景、3 次重复：[结果解读](results/experiment2_20261122_222733_5d9a17/结论.md)、[完整报告](results/experiment2_20261122_222733_5d9a17/report.md)、[逐试次 CSV](results/experiment2_20261122_222733_5d9a17/results.csv)、[LPIPS 与挽救率补充报告](results/experiment2_20261122_222733_5d9a17/supplement/report.md)。用于分享的报告、图表和统计保存在 `results/`，原始候选及任务日志保存在运行目录。
 
+## 多退化任务扩展
+
+新增 SOTS 去雾、Rain100L 去雨和 LOL-v1 低光增强，沿用 A/B/C、共享首次候选、编辑最多两次与工具最多一次的设置。代码全部位于 `experiments/`，核心闭环保持一致。
+
+| 数据集 | 场景与重复 | 配对 | C 组专用工具 |
+| --- | --- | --- | --- |
+| SOTS | 20 场景 × 3 次 | `IN` / `GT` 同名；同场景只选一个雾版本 | DehazeFormer |
+| Rain100L | 20 场景 × 3 次 | `input` / `target` 同名 | 关闭工具，C 与 B 使用相同路线 |
+| LOL-v1 | 全部 15 个测试场景 × 3 次 | `test/low` / `test/high` 同名 | Retinexformer |
+
+LOL-v1 使用 [Retinexformer 作者仓库列出的测试集下载来源](https://github.com/caiyuanhao1998/Retinexformer/blob/master/demo/examples/README.md)，数据及下载哈希保存在项目 `.cache/datasets/LOL-v1/`。SOTS 与 Rain100L 读取本地 `F:\cvlab\datasets\test-data`。抽样种子仍为 `20261112`。
+
+一次运行新增的三组数据集，并计算 PSNR、SSIM、LPIPS，生成匿名人工复核页面：
+
+```powershell
+.\.venv\Scripts\python.exe experiments/run_multidataset.py
+```
+
+先准备清单：追加 `--prepare-only`。继续已准备的批次：`--resume experiments/runs/multidataset_<时间>_<标识>`。每个数据集单独保存协议、源码快照、指标和调用记录；批次报告按数据集分别汇总，已有 CBSD68 去噪实验保留。
+
+单独运行一个数据集：
+
+```powershell
+.\.venv\Scripts\python.exe experiments/run_experiment2.py --dataset sots --scenes 20 --repeats 3
+.\.venv\Scripts\python.exe experiments/run_experiment2.py --dataset rain100l --scenes 20 --repeats 3
+.\.venv\Scripts\python.exe experiments/run_experiment2.py --dataset lol_v1 --scenes 15 --repeats 3
+```
+
+本轮新增任务的 [汇总报告](results/multidataset_20261123_163519_518a70/report.md) 与 [结果解读](results/multidataset_20261123_163519_518a70/结论.md) 已保存。离线任务对比图和低光规则冲突诊断由 `experiments/analyze_multidataset.py <批次目录>` 生成，读取已有输出计算，不发送修复或识图请求。
+
 ## 实验目的与架构对应
 
 实验比较验证、重试和专用工具回退对最终修复质量与处理开销的影响。A 提供单次编辑基线，B 加入候选验证和编辑重试，C 增加按需工具回退。三组共享首次候选，按相同场景与重复进行比较。

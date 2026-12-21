@@ -1,0 +1,609 @@
+{
+  "selection": "Exclude entire paired trial when B.output_is_input is true",
+  "aggregation": "Mean retained repeats within scene, then equal-weight mean across scenes",
+  "total_trial_count": 60,
+  "retained_trial_count": 34,
+  "excluded_trial_count": 26,
+  "excluded": [
+    {
+      "scene": "sots_0071",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "96a20bd68b82ccbaafece6e671811db84e2372054986c465f7b062fab71b377e"
+    },
+    {
+      "scene": "sots_0071",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "96a20bd68b82ccbaafece6e671811db84e2372054986c465f7b062fab71b377e"
+    },
+    {
+      "scene": "sots_0071",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "96a20bd68b82ccbaafece6e671811db84e2372054986c465f7b062fab71b377e"
+    },
+    {
+      "scene": "sots_0135",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a36529eff45db857f72b6496f2661cc907a887c16e08c0a5d0125ee038f89383"
+    },
+    {
+      "scene": "sots_0145",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "51d64d4f5cec129adae6d0568700656e522d37345463702d3e2f66c48aaf0c42"
+    },
+    {
+      "scene": "sots_0145",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "51d64d4f5cec129adae6d0568700656e522d37345463702d3e2f66c48aaf0c42"
+    },
+    {
+      "scene": "sots_0145",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "51d64d4f5cec129adae6d0568700656e522d37345463702d3e2f66c48aaf0c42"
+    },
+    {
+      "scene": "sots_0245",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "f537b7b7c17240463a34fdad9377fe5e94b8421b6305a4fa664b3074a0905b95"
+    },
+    {
+      "scene": "sots_0245",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "f537b7b7c17240463a34fdad9377fe5e94b8421b6305a4fa664b3074a0905b95"
+    },
+    {
+      "scene": "sots_0267",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a2310dd739b093fbb723d91589d6edad32ad9f354d0d768958b5132e7221dc34"
+    },
+    {
+      "scene": "sots_0268",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "1f5cc22d1a8d9f823ef5f179521b3bd1112e27d1236106bf389fb15ec571c0a0"
+    },
+    {
+      "scene": "sots_0268",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "1f5cc22d1a8d9f823ef5f179521b3bd1112e27d1236106bf389fb15ec571c0a0"
+    },
+    {
+      "scene": "sots_0268",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "1f5cc22d1a8d9f823ef5f179521b3bd1112e27d1236106bf389fb15ec571c0a0"
+    },
+    {
+      "scene": "sots_0364",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "bc69763815a5cb6a10e9d71fbaf1f9c001c2341d8a7a7170cb337c53c8ccf29e"
+    },
+    {
+      "scene": "sots_0364",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "bc69763815a5cb6a10e9d71fbaf1f9c001c2341d8a7a7170cb337c53c8ccf29e"
+    },
+    {
+      "scene": "sots_1027",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "613b6fa78bd3af9be09ec8d7844e08c4e18ea329de6877189eed899dec89539c"
+    },
+    {
+      "scene": "sots_1042",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a5bf27c5479d5ff1b828015b906dfe6dfae7793547c261f7e0ab178cc83f42f4"
+    },
+    {
+      "scene": "sots_1042",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a5bf27c5479d5ff1b828015b906dfe6dfae7793547c261f7e0ab178cc83f42f4"
+    },
+    {
+      "scene": "sots_1042",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "a5bf27c5479d5ff1b828015b906dfe6dfae7793547c261f7e0ab178cc83f42f4"
+    },
+    {
+      "scene": "sots_1877",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "e80cb1abac14e93923dcc0e3a1d5369bbc2c55110cb65e57dd0424fccfe500f7"
+    },
+    {
+      "scene": "sots_1877",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "e80cb1abac14e93923dcc0e3a1d5369bbc2c55110cb65e57dd0424fccfe500f7"
+    },
+    {
+      "scene": "sots_1877",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "e80cb1abac14e93923dcc0e3a1d5369bbc2c55110cb65e57dd0424fccfe500f7"
+    },
+    {
+      "scene": "sots_1923",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "b629df339881f82f28cac5df9228e4818cfbe5defb7b742f5f04d02d94ad1503"
+    },
+    {
+      "scene": "sots_1927",
+      "repeat": 1,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "e029aa6068860b33c23c73971ac5364884d4c8c133b6c4b7391f55a89d6b6ba6"
+    },
+    {
+      "scene": "sots_1927",
+      "repeat": 2,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "e029aa6068860b33c23c73971ac5364884d4c8c133b6c4b7391f55a89d6b6ba6"
+    },
+    {
+      "scene": "sots_1927",
+      "repeat": 3,
+      "reason": "B.output_is_input == true",
+      "B_output_sha256": "e029aa6068860b33c23c73971ac5364884d4c8c133b6c4b7391f55a89d6b6ba6"
+    }
+  ],
+  "retained": [
+    {
+      "scene": "sots_0059",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0059",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0059",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_0100",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0100",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0100",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_0135",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0135",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0155",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0155",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0155",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_0188",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0188",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0188",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_0245",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_0267",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0267",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0364",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0366",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_0366",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_0366",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_1027",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_1027",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_1747",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_1747",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_1747",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_1855",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_1855",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_1855",
+      "repeat": 3
+    },
+    {
+      "scene": "sots_1923",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_1923",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_1977",
+      "repeat": 1
+    },
+    {
+      "scene": "sots_1977",
+      "repeat": 2
+    },
+    {
+      "scene": "sots_1977",
+      "repeat": 3
+    }
+  ],
+  "full": {
+    "A": {
+      "trials": 60,
+      "scenes": 20,
+      "metrics": {
+        "psnr": {
+          "mean": 18.879273451545988,
+          "trial_mean": 18.87927345154599,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            18.06633430272622,
+            19.633211876695484
+          ]
+        },
+        "ssim": {
+          "mean": 0.6269838724256387,
+          "trial_mean": 0.6269838724256386,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            0.5838522065413323,
+            0.6668040300899396
+          ]
+        },
+        "lpips": {
+          "mean": 0.16047928755482038,
+          "trial_mean": 0.16047928755482038,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            0.14564759536956748,
+            0.17755267589353027
+          ]
+        }
+      }
+    },
+    "B": {
+      "trials": 60,
+      "scenes": 20,
+      "metrics": {
+        "psnr": {
+          "mean": 17.637686791327543,
+          "trial_mean": 17.637686791327543,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            16.714301906004604,
+            18.564074008366752
+          ]
+        },
+        "ssim": {
+          "mean": 0.7130808609810557,
+          "trial_mean": 0.7130808609810555,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            0.6587796329710628,
+            0.7598064944037377
+          ]
+        },
+        "lpips": {
+          "mean": 0.13582046528657277,
+          "trial_mean": 0.13582046528657277,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            0.11728912948009868,
+            0.15630478132826583
+          ]
+        }
+      }
+    },
+    "C": {
+      "trials": 60,
+      "scenes": 20,
+      "metrics": {
+        "psnr": {
+          "mean": 22.291800244351975,
+          "trial_mean": 22.29180024435197,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            20.007353913123243,
+            24.69292026735646
+          ]
+        },
+        "ssim": {
+          "mean": 0.7707009534205405,
+          "trial_mean": 0.7707009534205402,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            0.6984904970866208,
+            0.839975844716739
+          ]
+        },
+        "lpips": {
+          "mean": 0.1027532140724361,
+          "trial_mean": 0.1027532140724361,
+          "valid_trials": 60,
+          "scenes": 20,
+          "ci": [
+            0.07254446560633368,
+            0.13395999905148834
+          ]
+        }
+      }
+    }
+  },
+  "filtered": {
+    "A": {
+      "trials": 34,
+      "scenes": 14,
+      "metrics": {
+        "psnr": {
+          "mean": 18.918097827121183,
+          "trial_mean": 18.89740519314637,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            17.841643836862048,
+            20.012605212218045
+          ]
+        },
+        "ssim": {
+          "mean": 0.6292885372395215,
+          "trial_mean": 0.6343496042302356,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            0.5671252451097153,
+            0.6887391291084164
+          ]
+        },
+        "lpips": {
+          "mean": 0.16170360946229523,
+          "trial_mean": 0.16313275607193217,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            0.14339058367269378,
+            0.18222410551582774
+          ]
+        }
+      }
+    },
+    "B": {
+      "trials": 34,
+      "scenes": 14,
+      "metrics": {
+        "psnr": {
+          "mean": 18.99399644474621,
+          "trial_mean": 18.935930181154568,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            17.889145366233183,
+            20.05404056224587
+          ]
+        },
+        "ssim": {
+          "mean": 0.6327421237154237,
+          "trial_mean": 0.6342257092859179,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            0.5738453119779771,
+            0.6887728352658696
+          ]
+        },
+        "lpips": {
+          "mean": 0.1597604157314414,
+          "trial_mean": 0.16212248276261723,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            0.14118506498634814,
+            0.18058906154973162
+          ]
+        }
+      }
+    },
+    "C": {
+      "trials": 34,
+      "scenes": 14,
+      "metrics": {
+        "psnr": {
+          "mean": 20.138970471573078,
+          "trial_mean": 19.608119592736053,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            18.321573523919835,
+            22.283252557789023
+          ]
+        },
+        "ssim": {
+          "mean": 0.6681154798107863,
+          "trial_mean": 0.6540858353947195,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            0.5966685814698587,
+            0.738116543764482
+          ]
+        },
+        "lpips": {
+          "mean": 0.14929195901467684,
+          "trial_mean": 0.15511477190782041,
+          "valid_trials": 34,
+          "scenes": 14,
+          "ci": [
+            0.12026627055990197,
+            0.17734203798740747
+          ]
+        }
+      }
+    }
+  },
+  "paired": {
+    "B-A": {
+      "psnr": {
+        "mean_delta": 0.07589861762502557,
+        "ci": [
+          -0.028731579877716382,
+          0.23876536521505218
+        ],
+        "scenes": 14,
+        "trials": 34
+      },
+      "ssim": {
+        "mean_delta": 0.0034535864759021183,
+        "ci": [
+          -0.0070346235967494565,
+          0.01817460978532442
+        ],
+        "scenes": 14,
+        "trials": 34
+      },
+      "lpips": {
+        "mean_delta": -0.0019431937308538529,
+        "ci": [
+          -0.0064175426959991455,
+          0.0019185039259138562
+        ],
+        "scenes": 14,
+        "trials": 34
+      }
+    },
+    "C-B": {
+      "psnr": {
+        "mean_delta": 1.1449740268268676,
+        "ci": [
+          0.0,
+          2.94743610775244
+        ],
+        "scenes": 14,
+        "trials": 34
+      },
+      "ssim": {
+        "mean_delta": 0.03537335609536272,
+        "ci": [
+          0.0,
+          0.09326168954578973
+        ],
+        "scenes": 14,
+        "trials": 34
+      },
+      "lpips": {
+        "mean_delta": -0.010468456716764541,
+        "ci": [
+          -0.027487183078413916,
+          0.0
+        ],
+        "scenes": 14,
+        "trials": 34
+      }
+    }
+  },
+  "source": {
+    "results_sha256": "7a8870b1c243314544a3a202d542ef164cf565906f0de1212d18f77bde4fbaf1",
+    "manifest_sha256": "5130176ab4de80616e32945b34d588d02cda18a12b27b8b42f26eee78287b189",
+    "scored_rows_sha256": "308b2c0366daee870796b52a81c74f05b87b7cceb9e9aa247eb83c8ba2544d5f",
+    "lpips": {
+      "metric": "LPIPS",
+      "network": "alex",
+      "version": "0.1",
+      "package_version": "0.1.4",
+      "torch_version": "2.15.0+cpu",
+      "torchvision_version": "0.29.2",
+      "backbone": "AlexNet_Weights.IMAGENET1K_V1",
+      "backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "device": "cpu",
+      "dtype": "float32",
+      "normalization": "RGB / 127.5 - 1",
+      "spatial": false,
+      "eval_mode": true,
+      "image_size": "same evaluation copy as PSNR/SSIM; no extra resizing",
+      "source": "https://github.com/richzhang/PerceptualSimilarity"
+    },
+    "code_sha256": "5c21f9f517851ef7912efde5c4889abdb59c8c1c5a71373a36919c16ac52bcda"
+  },
+  "restoration_api_calls": 0,
+  "vlm_api_calls": 0
+}

@@ -1,0 +1,782 @@
+[
+  {
+    "scene": "rain100l_13",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\13.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\13.png",
+    "input_sha256": "3d22e3f10f6f72e3bcef275010e225bef5c20415c7ab8b8bf91a8c16d2eadf80",
+    "reference_sha256": "4791ea1a52331f79acb75ef1176acfb2a1e5143efab217ddf8faab9a019fe2c5",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "13",
+      "gradient_correlation": 0.6142227812784126,
+      "input_mean": 102.37499348958333,
+      "reference_mean": 93.12566189236111
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 19.83955587086704,
+      "ssim": 0.6888908154501229,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_13.png"
+    }
+  },
+  {
+    "scene": "rain100l_3",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\3.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\3.png",
+    "input_sha256": "d270384a0cd78a9f5447f936eb0ce5896ce949b8600bf280fe27ef45c2ec280a",
+    "reference_sha256": "d0b347a7d60dc07ff1fb8ee31fe59027ed4b2a2602151c5f897db56efb0978cf",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "3",
+      "gradient_correlation": 0.9847971460224517,
+      "input_mean": 127.21396918402777,
+      "reference_mean": 125.44932942708333
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 32.45682423507618,
+      "ssim": 0.9261228568318383,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_3.png"
+    }
+  },
+  {
+    "scene": "rain100l_34",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\34.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\34.png",
+    "input_sha256": "34efc2bb7436d0f25f5008707db6d98896e5b70990bc7c90fb4238446bca921a",
+    "reference_sha256": "31e16336e131abbc80fa26a8b84936b2f1d5afe33b3106b4fcee37ddf42de84d",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "34",
+      "gradient_correlation": 0.8724622800102393,
+      "input_mean": 129.58993489583332,
+      "reference_mean": 123.02452473958333
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 23.03734806566949,
+      "ssim": 0.7985364269503755,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_34.png"
+    }
+  },
+  {
+    "scene": "rain100l_9",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\9.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\9.png",
+    "input_sha256": "c6d30d54d227d21ddd021340eca4979ed6b26d2a6ec84e6aa4522a3d5078b859",
+    "reference_sha256": "e72ba2c536c299c17fc1befcbe2a9d24f70749222695f6eeac8cd16e3f88ae2c",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "9",
+      "gradient_correlation": 0.9775515090110588,
+      "input_mean": 105.13106553819445,
+      "reference_mean": 102.55732855902778
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 30.274646006943442,
+      "ssim": 0.942261007990593,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_9.png"
+    }
+  },
+  {
+    "scene": "rain100l_17",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\17.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\17.png",
+    "input_sha256": "07fa25cc94ef5e496e02f9e478b56dd2bead7691137860414417d47173fc6d96",
+    "reference_sha256": "a3e8806b52a6a1689d8b5b458bb8a0c713ef53b39103aad2154411b630a25827",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "17",
+      "gradient_correlation": 0.9189078270647318,
+      "input_mean": 120.42450737847223,
+      "reference_mean": 118.52294053819445
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 31.97720661266134,
+      "ssim": 0.9072762573595653,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_17.png"
+    }
+  },
+  {
+    "scene": "rain100l_44",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\44.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\44.png",
+    "input_sha256": "7bc79141cd8edfb0a26127912300b0b63ea97ae11bf061f10cd772b7168aad21",
+    "reference_sha256": "9d8ed92bf3b3311af464d8a801020f9073e91ec087526d322586b079e832ab76",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "44",
+      "gradient_correlation": 0.960478069529157,
+      "input_mean": 136.04836805555556,
+      "reference_mean": 131.94281684027777
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 27.39732383837639,
+      "ssim": 0.8990762589863331,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_44.png"
+    }
+  },
+  {
+    "scene": "rain100l_84",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\84.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\84.png",
+    "input_sha256": "0ec4650b74d4fb01f71c62680f1b78cb3a2fee562d74e2c5d5fda76fb1090eb9",
+    "reference_sha256": "5fad64a5c1efeb2dc35a35b372333dacbf599d5fb6eae40f8790ee931812f4cc",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "84",
+      "gradient_correlation": 0.7935375950613844,
+      "input_mean": 111.26006727430556,
+      "reference_mean": 102.0101584201389
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 20.138730715084996,
+      "ssim": 0.7434504710708753,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_84.png"
+    }
+  },
+  {
+    "scene": "rain100l_55",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\55.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\55.png",
+    "input_sha256": "d8d09e2d57a2e9fb42114411267b819a88ca3bd701de6da5879d00d7de69f492",
+    "reference_sha256": "eab35d79ca36f69b8892aa534f1dad2ab28d6b3b1fdbe1d705c10965778da759",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "55",
+      "gradient_correlation": 0.8553611087312368,
+      "input_mean": 137.73522135416667,
+      "reference_mean": 123.44229166666666
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 18.627673142479903,
+      "ssim": 0.7619087378460455,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_55.png"
+    }
+  },
+  {
+    "scene": "rain100l_57",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\57.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\57.png",
+    "input_sha256": "aa3eed65056f3adf03071cdf0f70206a056462334d3a889a05a27829a37364cb",
+    "reference_sha256": "b039f3004a96bdc1afc611af5600ee7af77174af0f8c48841876f9591ba21412",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "57",
+      "gradient_correlation": 0.9179474476229564,
+      "input_mean": 114.31713758680556,
+      "reference_mean": 108.72398654513889
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 25.560799630861712,
+      "ssim": 0.8648751854932629,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_57.png"
+    }
+  },
+  {
+    "scene": "rain100l_88",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\88.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\88.png",
+    "input_sha256": "93414db80e487a7314f18ac959f7fd268c792425d0efabf65262d74f6a84b978",
+    "reference_sha256": "3ab4cdf10a2292ff89a6d90b5784c2bfbe2a1919d84dfdb7310f1dd1e3c28add",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "88",
+      "gradient_correlation": 0.8646823791374714,
+      "input_mean": 153.34582465277776,
+      "reference_mean": 149.09383680555555
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 27.134279950594223,
+      "ssim": 0.8585399918980176,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_88.png"
+    }
+  },
+  {
+    "scene": "rain100l_10",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\10.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\10.png",
+    "input_sha256": "7d41f20424ff724ba57504685e87413c9259b5c0f77a471aa05ad5e1fdd41728",
+    "reference_sha256": "6ff690d2232809bc30e6f3c38b9841e74a14789a7c66621a192642d2984d2808",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "10",
+      "gradient_correlation": 0.8750098688835916,
+      "input_mean": 131.93951388888888,
+      "reference_mean": 126.55598524305556
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 24.590039922238898,
+      "ssim": 0.8131816062941022,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_10.png"
+    }
+  },
+  {
+    "scene": "rain100l_70",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\70.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\70.png",
+    "input_sha256": "3d2c8ceb30c5e2480f807eba06613f0a8fe831661b3b5ea9be44113dbc1c919a",
+    "reference_sha256": "a328d386a3b80c9fdade7e8b6004486a69db356f74698c552c69500f3a89eebf",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "70",
+      "gradient_correlation": 0.9562621140784702,
+      "input_mean": 190.61798611111112,
+      "reference_mean": 186.42477430555556
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 27.209926737258968,
+      "ssim": 0.8637399712505612,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_70.png"
+    }
+  },
+  {
+    "scene": "rain100l_50",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\50.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\50.png",
+    "input_sha256": "b7ecccbc1f62ce6e0246d41eaeed2d3d6e515a1a3a40e3385ababa16d2eeb848",
+    "reference_sha256": "8b241cf58dd17c4707f8c3e995b5ad357845ded6c5e9d379257e95e4381ea1e8",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "50",
+      "gradient_correlation": 0.6798475057376163,
+      "input_mean": 117.47103515625,
+      "reference_mean": 111.95190755208333
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 25.53435970515027,
+      "ssim": 0.7191205278684715,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_50.png"
+    }
+  },
+  {
+    "scene": "rain100l_80",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\80.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\80.png",
+    "input_sha256": "b0a1b3780f8a3cbc9061d6c7a9cb65742bb1046944b51463d839df3657006563",
+    "reference_sha256": "ebeffa82231b8939761c9d7baa1b520b882a5c29858bbad088715db9ea84b52f",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "80",
+      "gradient_correlation": 0.7704034770789155,
+      "input_mean": 84.46416883680556,
+      "reference_mean": 78.62238715277778
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 25.38919288136308,
+      "ssim": 0.7568563825818774,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_80.png"
+    }
+  },
+  {
+    "scene": "rain100l_95",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\95.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\95.png",
+    "input_sha256": "351fb5a45b62695c8225508f1344d6e86a47d9a449e47c91dafc8dfab1c0a42d",
+    "reference_sha256": "c1e5393a4513179b03b0055d8ab67bf537292cbe78bdaee23a8f804ab4ba02e0",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "95",
+      "gradient_correlation": 0.6354854657589837,
+      "input_mean": 127.5314474826389,
+      "reference_mean": 119.29378038194444
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 21.106966498440713,
+      "ssim": 0.7168541416806565,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_95.png"
+    }
+  },
+  {
+    "scene": "rain100l_75",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\75.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\75.png",
+    "input_sha256": "85c5bfb1350ab598761fb85be5bf6d9eb374bc410a9579a7074b6bf8f49cc207",
+    "reference_sha256": "fb833076385f1109362849850e435aa97f6d30f9b7a2f5703c1491a4bcd0e097",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "75",
+      "gradient_correlation": 0.9381725379767373,
+      "input_mean": 134.29583550347223,
+      "reference_mean": 129.29754557291668
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 26.40938729378201,
+      "ssim": 0.8970409970942893,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_75.png"
+    }
+  },
+  {
+    "scene": "rain100l_64",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\64.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\64.png",
+    "input_sha256": "4430594016359c6fc79116f96bad78cb3c6ca98df4ba96c436d3cb28b99a65b7",
+    "reference_sha256": "f2cc5bb12452952ecc3f826c6721a7d080e184606e22b0f2808259127a60b359",
+    "dimensions": [
+      480,
+      320
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "64",
+      "gradient_correlation": 0.8214055444664601,
+      "input_mean": 167.1876388888889,
+      "reference_mean": 162.03510199652777
+    },
+    "input_metrics": {
+      "original_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 26.29477266955594,
+      "ssim": 0.7678139247595888,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_64.png"
+    }
+  },
+  {
+    "scene": "rain100l_26",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\26.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\26.png",
+    "input_sha256": "1ea9c4570c4d1ee1478ef3b325d4b58dd20c83b92ba8b0a6eb81c7241a41ad78",
+    "reference_sha256": "3721737f6d8e993b8a563b1b9757cfd8078be56aa150da68a1556f51ac17e5c4",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "26",
+      "gradient_correlation": 0.9598105556504682,
+      "input_mean": 88.54967013888889,
+      "reference_mean": 82.93781901041666
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 24.998064337003694,
+      "ssim": 0.8340428971225942,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_26.png"
+    }
+  },
+  {
+    "scene": "rain100l_68",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\68.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\68.png",
+    "input_sha256": "29b6933d4732532fa965dff64f374d53f65da42aab6d9ff330029fef22e6f057",
+    "reference_sha256": "d18b407606d893f895e98c3b40311e9b9af57617866637503f47161400e450e3",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "68",
+      "gradient_correlation": 0.9325821345454254,
+      "input_mean": 115.8312109375,
+      "reference_mean": 110.85615885416667
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 26.584796048387204,
+      "ssim": 0.849502650229964,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_68.png"
+    }
+  },
+  {
+    "scene": "rain100l_82",
+    "dataset": "rain100l",
+    "dataset_label": "Rain100L 去雨",
+    "input": "F:\\cvlab\\datasets\\test-data\\Rain100L\\input\\82.png",
+    "reference": "F:\\cvlab\\datasets\\test-data\\Rain100L\\target\\82.png",
+    "input_sha256": "0db9c08df9d1fcf55e2ebbd8006a70b152dd914e22d6b5460f48de2e14db0b2b",
+    "reference_sha256": "80633e6f50a58c99a6b3c89edab1be0e960cb66f2e73cddeacddf1345436af4b",
+    "dimensions": [
+      320,
+      480
+    ],
+    "requirement": "去除图像中的雨丝，恢复清晰度，保留主要物体、背景、自然颜色、构图和物体位置。",
+    "disable_tools": true,
+    "pairing": {
+      "method": "dataset_filename_and_dimensions",
+      "original_scene": "82",
+      "gradient_correlation": 0.9615496742793075,
+      "input_mean": 131.34459635416667,
+      "reference_mean": 126.25197699652777
+    },
+    "input_metrics": {
+      "original_size": [
+        320,
+        480
+      ],
+      "reference_size": [
+        320,
+        480
+      ],
+      "ratio_error": 0.0,
+      "eligible": true,
+      "mapping": "none",
+      "psnr": 26.525385413921626,
+      "ssim": 0.9048070485823749,
+      "perfect_match": false,
+      "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163523_ac48da\\input_metrics\\rain100l_82.png"
+    }
+  }
+]

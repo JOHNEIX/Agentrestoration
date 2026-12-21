@@ -1,0 +1,567 @@
+{
+  "stage": "post_hoc_diagnostic",
+  "formal_abc_results_changed": false,
+  "restoration_api_calls": 0,
+  "vlm_api_calls": 0,
+  "source_code_sha256": "c0b55725c651e14429e76844a831d541e33029354b6f2bd41f1c8babfd97a54b",
+  "rows": [
+    {
+      "scene": "lol_v1_23",
+      "repeat": 1,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_23\\repeat_01\\C\\20261123_172232_9dc8e95548\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_23\\repeat_01\\C\\20261123_172232_9dc8e95548\\tool_1.png",
+      "candidate_sha256": "10d8705665b70b5c26c7fe94459e93704f012b4c065af26c85461c8f77ca8a0e",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously obscured details in the storage box (folded clothes, wire rack) and wall texture are now visible, while the Totoro plush, box, and background poster remain in correct position and proportion. The red outline region (left edge, ~2.3%–15.2% width, full height) shows a shift from near-black (before_rgb [1,1,0] ≈ black) to a warm brownish tone ([82,59,45]), consistent with low-light recovery revealing a wooden surface or frame—not an unrequested fill or background replacement. This color change is expected in denoising/dehazing of underexposed areas and does not violate the request to 'keep natural exposure and color' or 'preserve main objects, background, composition'. No large flat-color blocks, object displacement, or background substitution is observed. The cyan outlines mark newly visible texture (e.g., fabric folds), not artifacts.",
+        "retry_instruction": "None — the restoration is appropriate and meets the user's request.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously obscured details in the storage box (folded clothes, wire rack) and wall texture are now visible, while the Totoro plush, box, and background poster remain in correct position and proportion. The red outline region (left edge, ~2.3%–15.2% width, full height) shows a shift from near-black (before_rgb [1,1,0] ≈ black) to a warm brownish tone ([82,59,45]), consistent with low-light recovery revealing a wooden surface or frame—not an unrequested fill or background replacement. This color change is expected in denoising/dehazing of underexposed areas and does not violate the request to 'keep natural exposure and color' or 'preserve main objects, background, composition'. No large flat-color blocks, object displacement, or background substitution is observed. The cyan outlines mark newly visible texture (e.g., fabric folds), not artifacts.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 22.7766202673339,
+        "ssim": 0.8290037605134403,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_23.png",
+        "lpips": 0.21609298884868622
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 4.64645624240439,
+        "ssim": 0.07748343026990212,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_23.png"
+      }
+    },
+    {
+      "scene": "lol_v1_23",
+      "repeat": 2,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_23\\repeat_02\\C\\20261123_172256_a600a926cc\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_23\\repeat_02\\C\\20261123_172256_a600a926cc\\tool_1.png",
+      "candidate_sha256": "10d8705665b70b5c26c7fe94459e93704f012b4c065af26c85461c8f77ca8a0e",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously obscured details in the storage box (folded clothes, wire rack) and background wall texture are now visible. The main subjects (Totoro plush, box, poster) remain in identical positions and proportions; composition and geometry are preserved. The cyan outline region on the left (normalized [0.0234, 0.0, 0.1523, 1.0]) corresponds to a dark vertical edge (likely a door frame or wall seam) that was near-black in Image 1 and now shows natural wood-like texture and color (RGB ~[82,59,45] vs original near-[255,255,255] due to underexposure). This is a normal restoration outcome—denoising + low-light enhancement recovering plausible surface detail—not an unrequested fill or background replacement. No flat color blocks, object removal, or position shifts are observed. The change aligns with the request to 'enhance low light... keep natural exposure and colors' and 'preserve main objects, background, composition and object positions'.",
+        "retry_instruction": "None needed — the enhancement is appropriate and preserves structure.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously obscured details in the storage box (folded clothes, wire rack) and background wall texture are now visible. The main subjects (Totoro plush, box, poster) remain in identical positions and proportions; composition and geometry are preserved. The cyan outline region on the left (normalized [0.0234, 0.0, 0.1523, 1.0]) corresponds to a dark vertical edge (likely a door frame or wall seam) that was near-black in Image 1 and now shows natural wood-like texture and color (RGB ~[82,59,45] vs original near-[255,255,255] due to underexposure). This is a normal restoration outcome—denoising + low-light enhancement recovering plausible surface detail—not an unrequested fill or background replacement. No flat color blocks, object removal, or position shifts are observed. The change aligns with the request to 'enhance low light... keep natural exposure and colors' and 'preserve main objects, background, composition and object positions'.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 22.7766202673339,
+        "ssim": 0.8290037605134403,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_23.png",
+        "lpips": 0.21609298884868622
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 4.64645624240439,
+        "ssim": 0.07748343026990212,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_23.png"
+      }
+    },
+    {
+      "scene": "lol_v1_23",
+      "repeat": 3,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_23\\repeat_03\\C\\20261123_172306_79212de2db\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_23\\repeat_03\\C\\20261123_172306_79212de2db\\tool_1.png",
+      "candidate_sha256": "10d8705665b70b5c26c7fe94459e93704f012b4c065af26c85461c8f77ca8a0e",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously obscured details in the storage box (folded clothes, wire rack) and background wall texture are now visible, while the main subjects (Totoro plush, box, poster) and scene composition remain intact. The cyan outline region on the left (normalized [0.0234, 0.0, 0.1523, 1.0]) corresponds to a vertical wooden frame/post that was nearly black in Image 1; in Image 2 it reveals natural wood grain and color (RGB ~[82,59,45] vs original near-black [1,1,0]), which is consistent with low-light recovery—not an unrequested fill or background replacement. No large color blocks, object removal, or position shifts are observed. This aligns with the user’s request to enhance dark areas while preserving natural exposure, color, and structure.",
+        "retry_instruction": "None needed — the restoration is appropriate and successful.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously obscured details in the storage box (folded clothes, wire rack) and background wall texture are now visible, while the main subjects (Totoro plush, box, poster) and scene composition remain intact. The cyan outline region on the left (normalized [0.0234, 0.0, 0.1523, 1.0]) corresponds to a vertical wooden frame/post that was nearly black in Image 1; in Image 2 it reveals natural wood grain and color (RGB ~[82,59,45] vs original near-black [1,1,0]), which is consistent with low-light recovery—not an unrequested fill or background replacement. No large color blocks, object removal, or position shifts are observed. This aligns with the user’s request to enhance dark areas while preserving natural exposure, color, and structure.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 22.7766202673339,
+        "ssim": 0.8290037605134403,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_23.png",
+        "lpips": 0.21609298884868622
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 4.64645624240439,
+        "ssim": 0.07748343026990212,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_23.png"
+      }
+    },
+    {
+      "scene": "lol_v1_493",
+      "repeat": 1,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_493\\repeat_01\\C\\20261123_173011_abe9e3014e\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_493\\repeat_01\\C\\20261123_173011_abe9e3014e\\tool_1.png",
+      "candidate_sha256": "ef771f1c261c93bf133d7c4fcfd98ea356dc905c7007a8f1104db3f0e01d54eb",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously obscured details (e.g., pattern on fabric, grapes, bottle label, plush texture) are now visible with natural exposure and color fidelity. The main subjects (plush toy, bottle, grapes, fabric, color chart) retain their positions, sizes, and spatial relationships; no object count or layout change is evident. The cyan outline region (left side, normalized [0.0, 0.345, 0.414, 0.947]) corresponds to a dark area in Image 1 that now reveals fine patterned fabric and object edges—this is a legitimate restoration, not an artifact. The RGB shift ([0,1,0]→[7,14,14]) reflects subtle brightening and chroma recovery in a very dark region, consistent with low-light enhancement. No unrequested background replacement, flat color fills, or structural distortion observed.",
+        "retry_instruction": "None — the enhancement successfully fulfills the request: dark areas are clarified while preserving natural appearance, main objects, background, composition, and object positions.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously obscured details (e.g., pattern on fabric, grapes, bottle label, plush texture) are now visible with natural exposure and color fidelity. The main subjects (plush toy, bottle, grapes, fabric, color chart) retain their positions, sizes, and spatial relationships; no object count or layout change is evident. The cyan outline region (left side, normalized [0.0, 0.345, 0.414, 0.947]) corresponds to a dark area in Image 1 that now reveals fine patterned fabric and object edges—this is a legitimate restoration, not an artifact. The RGB shift ([0,1,0]→[7,14,14]) reflects subtle brightening and chroma recovery in a very dark region, consistent with low-light enhancement. No unrequested background replacement, flat color fills, or structural distortion observed.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 21.187586413306533,
+        "ssim": 0.6808949756378562,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_493.png",
+        "lpips": 0.14703118801116943
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 10.891508216598096,
+        "ssim": 0.196550459783583,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_493.png"
+      }
+    },
+    {
+      "scene": "lol_v1_493",
+      "repeat": 2,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_493\\repeat_02\\C\\20261123_173021_3bcd64ccc1\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_493\\repeat_02\\C\\20261123_173021_3bcd64ccc1\\tool_1.png",
+      "candidate_sha256": "ef771f1c261c93bf133d7c4fcfd98ea356dc905c7007a8f1104db3f0e01d54eb",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously obscured details (e.g., pattern on fabric, grapes, bottle label, plush texture) are now visible with natural exposure and color fidelity. The main subjects (plush toy, bottle, grapes, fabric, color chart) retain their positions, sizes, and spatial relationships; no object count or layout change is evident. The cyan outline region (left side, normalized [0.0, 0.345, 0.414, 0.947]) corresponds to a dark area in Image 1 that was nearly black; in Image 2 it reveals the colorful fabric pattern and bottle—this is a legitimate restoration, not an unrequested fill or background replacement. The RGB shift ([0,1,0]→[7,14,14]) reflects recovery of very low-signal pixels, consistent with low-light enhancement. No flat color blocks, background substitution, or unnatural artifacts are present. The request explicitly allows low-light enhancement to make dark content visible while preserving composition and objects—this is fulfilled.",
+        "retry_instruction": "None needed; the enhancement is appropriate and faithful to the request.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously obscured details (e.g., pattern on fabric, grapes, bottle label, plush texture) are now visible with natural exposure and color fidelity. The main subjects (plush toy, bottle, grapes, fabric, color chart) retain their positions, sizes, and spatial relationships; no object count or layout change is evident. The cyan outline region (left side, normalized [0.0, 0.345, 0.414, 0.947]) corresponds to a dark area in Image 1 that was nearly black; in Image 2 it reveals the colorful fabric pattern and bottle—this is a legitimate restoration, not an unrequested fill or background replacement. The RGB shift ([0,1,0]→[7,14,14]) reflects recovery of very low-signal pixels, consistent with low-light enhancement. No flat color blocks, background substitution, or unnatural artifacts are present. The request explicitly allows low-light enhancement to make dark content visible while preserving composition and objects—this is fulfilled.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 21.187586413306533,
+        "ssim": 0.6808949756378562,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_493.png",
+        "lpips": 0.14703118801116943
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 10.891508216598096,
+        "ssim": 0.196550459783583,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_493.png"
+      }
+    },
+    {
+      "scene": "lol_v1_493",
+      "repeat": 3,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_493\\repeat_03\\C\\20261123_173030_8b2a6c6b29\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_493\\repeat_03\\C\\20261123_173030_8b2a6c6b29\\tool_1.png",
+      "candidate_sha256": "ef771f1c261c93bf133d7c4fcfd98ea356dc905c7007a8f1104db3f0e01d54eb",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously obscured details (e.g., pattern on fabric, grapes, bottle label, plush texture) are now visible with natural exposure and color fidelity. The main subjects (plush toy, bottle, grapes, fabric, color chart) retain their positions, sizes, and spatial relationships; no object count or layout change is evident. The cyan outline region (left side, normalized [0.0, 0.345, 0.414, 0.947]) corresponds to a dark area in Image 1 that was nearly black; in Image 2 it reveals the colorful fabric pattern and bottle—this is a legitimate restoration, not an unrequested fill or background replacement. The RGB shift ([0,1,0]→[7,14,14]) reflects recovery of very low-signal pixels, consistent with low-light enhancement. No flat color blocks, background substitution, or structural artifacts are present. This aligns with the user’s request to enhance暗处 content while preserving composition, objects, and natural appearance.",
+        "retry_instruction": "None — the enhancement is appropriate and successful.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously obscured details (e.g., pattern on fabric, grapes, bottle label, plush texture) are now visible with natural exposure and color fidelity. The main subjects (plush toy, bottle, grapes, fabric, color chart) retain their positions, sizes, and spatial relationships; no object count or layout change is evident. The cyan outline region (left side, normalized [0.0, 0.345, 0.414, 0.947]) corresponds to a dark area in Image 1 that was nearly black; in Image 2 it reveals the colorful fabric pattern and bottle—this is a legitimate restoration, not an unrequested fill or background replacement. The RGB shift ([0,1,0]→[7,14,14]) reflects recovery of very low-signal pixels, consistent with low-light enhancement. No flat color blocks, background substitution, or structural artifacts are present. This aligns with the user’s request to enhance暗处 content while preserving composition, objects, and natural appearance.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 21.187586413306533,
+        "ssim": 0.6808949756378562,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_493.png",
+        "lpips": 0.14703118801116943
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 10.891508216598096,
+        "ssim": 0.196550459783583,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_493.png"
+      }
+    },
+    {
+      "scene": "lol_v1_778",
+      "repeat": 1,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_778\\repeat_01\\C\\20261123_173327_b5485d09ad\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_778\\repeat_01\\C\\20261123_173327_b5485d09ad\\tool_1.png",
+      "candidate_sha256": "96e36d92955dfd38b3ae11e547224029af425a39b11fc7e6cdfe40904c137175",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously dark, indistinct areas (e.g., the left-side wall and seating structure) are now visible with recovered texture, contrast, and natural color. The main subjects (seats, court, railings, background banners) retain their positions, geometry, and composition. The cyan-outlined region corresponds to a formerly underexposed wall that is now revealed as blue-painted concrete—this is a legitimate restoration, not an unrequested fill or replacement. The RGB shift (from near-black [0,4,4] to [34,63,79]) reflects recovery of ambient illumination, consistent with the request to 'make dark areas clearly visible' while preserving natural exposure and color. No background replacement, flat color blocks, or structural distortion is observed.",
+        "retry_instruction": "None needed; the enhancement is appropriate and faithful to the request.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously dark, indistinct areas (e.g., the left-side wall and seating structure) are now visible with recovered texture, contrast, and natural color. The main subjects (seats, court, railings, background banners) retain their positions, geometry, and composition. The cyan-outlined region corresponds to a formerly underexposed wall that is now revealed as blue-painted concrete—this is a legitimate restoration, not an unrequested fill or replacement. The RGB shift (from near-black [0,4,4] to [34,63,79]) reflects recovery of ambient illumination, consistent with the request to 'make dark areas clearly visible' while preserving natural exposure and color. No background replacement, flat color blocks, or structural distortion is observed.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 23.42940951555114,
+        "ssim": 0.7821739278029156,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_778.png",
+        "lpips": 0.15266215801239014
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 8.877230625138132,
+        "ssim": 0.07767594492527595,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_778.png"
+      }
+    },
+    {
+      "scene": "lol_v1_778",
+      "repeat": 2,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_778\\repeat_02\\C\\20261123_173349_8bf6323e37\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_778\\repeat_02\\C\\20261123_173349_8bf6323e37\\tool_1.png",
+      "candidate_sha256": "96e36d92955dfd38b3ae11e547224029af425a39b11fc7e6cdfe40904c137175",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously dark, indistinct areas (e.g., the left-side wall and seating structure) are now visible with recovered texture, contrast, and natural color. The main subjects (seats, court, railings, background banner) retain their positions, geometry, and composition. The cyan outline region corresponds to a formerly underexposed wall area that is now revealed as blue-painted concrete—this is a legitimate restoration, not an unrequested fill or replacement. The RGB shift ([0,4,4] → [34,63,79]) reflects recovery of shadow detail, not artificial recoloring; the hue remains consistent with ambient lighting and surrounding surfaces. No background replacement, flat color blocks, or object displacement is observed. This aligns with the user’s request to enhance dark areas while preserving natural exposure, color, and scene structure.",
+        "retry_instruction": "None needed — the enhancement is appropriate and successful.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously dark, indistinct areas (e.g., the left-side wall and seating structure) are now visible with recovered texture, contrast, and natural color. The main subjects (seats, court, railings, background banner) retain their positions, geometry, and composition. The cyan outline region corresponds to a formerly underexposed wall area that is now revealed as blue-painted concrete—this is a legitimate restoration, not an unrequested fill or replacement. The RGB shift ([0,4,4] → [34,63,79]) reflects recovery of shadow detail, not artificial recoloring; the hue remains consistent with ambient lighting and surrounding surfaces. No background replacement, flat color blocks, or object displacement is observed. This aligns with the user’s request to enhance dark areas while preserving natural exposure, color, and scene structure.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 23.42940951555114,
+        "ssim": 0.7821739278029156,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_778.png",
+        "lpips": 0.15266215801239014
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 8.877230625138132,
+        "ssim": 0.07767594492527595,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_778.png"
+      }
+    },
+    {
+      "scene": "lol_v1_778",
+      "repeat": 3,
+      "record_file": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_778\\repeat_03\\C\\20261123_173413_13cf599b7a\\record.json",
+      "candidate": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\trials\\lol_v1_778\\repeat_03\\C\\20261123_173413_13cf599b7a\\tool_1.png",
+      "candidate_sha256": "96e36d92955dfd38b3ae11e547224029af425a39b11fc7e6cdfe40904c137175",
+      "proposed": {
+        "decision": "accept",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "The candidate image shows clear low-light enhancement: previously dark, indistinct areas (e.g., the left-side wall and seating structure) are now visible with recovered texture, contrast, and natural color. The main subjects (seats, court, railings, background banners) retain their positions, geometry, and composition. The cyan-outlined region corresponds to a formerly underexposed wall that is now revealed as blue-painted concrete—this is a legitimate restoration, not an unrequested fill or replacement. The RGB shift (from near-black [0,4,4] to [34,63,79]) reflects recovery of ambient illumination, consistent with the request to 'make dark areas clearly visible' while preserving natural exposure and color. No background replacement, flat color blocks, or structural distortion is observed.",
+        "retry_instruction": "None needed; the enhancement is appropriate and faithful to the request.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "effective": {
+        "decision": "uncertain",
+        "quality_improved": true,
+        "structure_preserved": true,
+        "issues": [],
+        "reason": "外观变化未确认，或色块证据与正常修复结论冲突。 The candidate image shows clear low-light enhancement: previously dark, indistinct areas (e.g., the left-side wall and seating structure) are now visible with recovered texture, contrast, and natural color. The main subjects (seats, court, railings, background banners) retain their positions, geometry, and composition. The cyan-outlined region corresponds to a formerly underexposed wall that is now revealed as blue-painted concrete—this is a legitimate restoration, not an unrequested fill or replacement. The RGB shift (from near-black [0,4,4] to [34,63,79]) reflects recovery of ambient illumination, consistent with the request to 'make dark areas clearly visible' while preserving natural exposure and color. No background replacement, flat color blocks, or structural distortion is observed.",
+        "retry_instruction": "Review the reported color regions. Preserve background and appearance unless the original user requested their change.",
+        "structure_issue": "none",
+        "appearance_change": "normal_repair"
+      },
+      "rejected_tool_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 23.42940951555114,
+        "ssim": 0.7821739278029156,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\multidataset_20261123_163519_518a70\\gate_evaluation\\lol_v1_778.png",
+        "lpips": 0.15266215801239014
+      },
+      "final_input_metrics": {
+        "original_size": [
+          600,
+          400
+        ],
+        "reference_size": [
+          600,
+          400
+        ],
+        "ratio_error": 0.0,
+        "eligible": true,
+        "mapping": "none",
+        "psnr": 8.877230625138132,
+        "ssim": 0.07767594492527595,
+        "perfect_match": false,
+        "evaluated_image": "F:\\Agentrestoration\\experiments\\runs\\experiment2_20261123_163529_1ceb50\\input_metrics\\lol_v1_778.png"
+      }
+    }
+  ]
+}

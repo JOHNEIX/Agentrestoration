@@ -1,0 +1,34 @@
+{
+  "stage": "post_hoc_additional_evaluation",
+  "time": "2026-11-23T09:18:46.408295+00:00",
+  "restoration_api_calls": 0,
+  "results_sha256": "fc1b02b02012d077a46b400c3f4d9b309a3aa767e2999306b32dfbd24046edc1",
+  "manifest_sha256": "b232f82ffdcaf92f11bed99f1a20273794dfcb339c4091f7d7aeff5d8f8efbfe",
+  "lpips": {
+    "metric": "LPIPS",
+    "network": "alex",
+    "version": "0.1",
+    "package_version": "0.1.4",
+    "torch_version": "2.15.0+cpu",
+    "torchvision_version": "0.29.2",
+    "backbone": "AlexNet_Weights.IMAGENET1K_V1",
+    "backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+    "device": "cpu",
+    "dtype": "float32",
+    "normalization": "RGB / 127.5 - 1",
+    "spatial": false,
+    "eval_mode": true,
+    "image_size": "same evaluation copy as PSNR/SSIM; no extra resizing",
+    "source": "https://github.com/richzhang/PerceptualSimilarity"
+  },
+  "aggregation": "Average repeats within scene, then average scenes; paired bootstrap by scene",
+  "rescue_definition": "B not accepted; C accepted and both final PSNR/SSIM exceed B",
+  "risk_definition": "Delta PSNR below 0; extra threshold -1 dB; mean of worst ceil(10%) trials",
+  "review_seed": 20261112,
+  "source_sha256": {
+    "supplement.py": "18a845ec4dcb771bb35124c447180ea6f4106844ba6f93f8af2f9f2b936db635",
+    "review.py": "4417d8060ab120a1b2aba85b03d8a0af0f50822bff35372c244763f08ab8834a",
+    "review_template.html": "a70b9ca4c2a0c892a2a7392dc960af9fc829122523e9bae5f1def7a82d56125c"
+  }
+}
